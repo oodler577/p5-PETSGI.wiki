@@ -1,0 +1,31 @@
+# X16 readers
+
+Unpack the ZIP into a writable folder. Keep the PRG and x16net.bin together.
+Start the R49 serial-card emulator with the PRG and press Enter at the
+default URL.
+
+| Download | Contents |
+| --- | --- |
+| [PETSGI-WIKIPEDIA.zip](http://89.40.31.51/downloads/PETSGI-WIKIPEDIA.zip) | Live English Wikipedia, section contents, paging, and followable internal links. |
+| [PETSGI-POD.zip](http://89.40.31.51/downloads/PETSGI-POD.zip) | Installed documentation for PETSGI, Dispatch::Fu, and Util::H2O::More. |
+| [PETSGI-READINGS.zip](http://89.40.31.51/downloads/PETSGI-READINGS.zip) | Attributed readings and project commentary on Rerum Novarum and Magnifica Humanitas. |
+
+Use Up and Down to select, Enter to open, and Left or B to return. Reader
+pages also accept N, P, and C for Next, Previous, and Contents. Wikipedia
+offers L for links in the current section and starts with three seed
+articles. Its source section includes the article's revision, history,
+and license.
+
+The X16 loaders share protocol 4. Each build has its own default CGI URL.
+They can stream data assets through a 4 KiB buffer to a 512 KiB file on
+device 8. Small tokenized BASIC pages continue to execute immediately.
+
+The Perl DSL uses reader, section, and preformatted for documents
+independent of their input source. The X16 renderer lays out the screen
+and preserves the case and indentation of code. The same app structure can
+describe a document for another target renderer.
+
+- [Build, deploy, DSL, and wire details](https://github.com/oodler577/p5-PETSGI/blob/main/docs/READERS.md)
+- [Rerum Novarum](https://www.vatican.va/content/leo-xiii/en/encyclicals/documents/hf_l-xiii_enc_15051891_rerum-novarum.html)
+- [Magnifica Humanitas](https://www.vatican.va/content/leo-xiv/en/encyclicals/documents/20260515-magnifica-humanitas.html)
+

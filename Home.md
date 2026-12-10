@@ -12,6 +12,7 @@ Commander X16 with an R49 ROM and the serial-network emulator overlay.
 - [Source repository](https://github.com/oodler577/p5-PETSGI)
 
 - [X16 Files browser](X16-Files)
+- [X16 Wikipedia, POD, and Readings](X16-Readers)
 - [Portable cursor menu widgets](Cursor-Menus)
 
 - [Platforms and access methods](Platforms-and-Access)
