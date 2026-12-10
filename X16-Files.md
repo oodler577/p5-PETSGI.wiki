@@ -40,13 +40,23 @@ PETSGI_X16FILES_TT. The default uses inline page text.
 
 ## Public example
 
-The DC VM indexes the full launcher feed and displays categories with a
-verified standalone PRG. Matrix-style Digital Rain Screensaver is the first
-reviewed live package. Its downloaded direct PRG was staged byte-for-byte
-and ran in the serial-card emulator. ZIP extraction and execution were
-also exercised with the PETSGI Countdown example packaged under a nested
-ZIP member path. Packages like X16 Gopher that require another file remain
-browseable with a dependency note after review.
+The live browser follows the launcher feed's explicit PRG format.
+Publication also requires a launch test with PETSGI and a verified
+redistribution license. The December 10 feed listed 16 direct PRGs.
+Three passed with the current loader, ten downloads exceeded 4 KiB,
+and three upstream downloads returned HTTP 403.
+
+| Category | Verified program | Upstream and license |
+| --- | --- | --- |
+| Programming | BASLOAD 0.2.6 | [Release](https://github.com/stefan-b-jakobsson/basload/releases/tag/0.2.6) · [BSD 2-Clause](http://89.40.31.51/catalog/basload-license.txt) |
+| Systems | Conway's Game of Life Screensaver v1.0.1 | [Release](https://github.com/Hechelion/cx16_conwayslifegame/releases/tag/v1.0.1-R43) · [MIT](http://89.40.31.51/catalog/conway-license.txt) |
+| Systems | Matrix-style Digital Rain Screensaver | [Upstream](https://github.com/markjreed/commander-x16/tree/6a56fa53cb704cba0a1cede975fed8d6c344cef1/matrix) · [BSD 2-Clause](http://89.40.31.51/catalog/matrix-license.txt) |
+
+The checked-in reviewed-direct.json records the upstream URL and digest
+for each tested binary. When using this review file, run preparation
+from the directory that contains the verified PRGs, named by digest.
+The CGI also supports reviewed ZIP members. Countdown exercised that
+path in the private test catalog.
 
 - [PETSGI-X16FILES.zip](http://89.40.31.51/downloads/PETSGI-X16FILES.zip)
 - [X16 Files CGI](http://89.40.31.51/cgi-bin/x16/serialcard/x16files.cgi)
