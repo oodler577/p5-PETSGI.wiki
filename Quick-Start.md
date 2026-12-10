@@ -9,7 +9,7 @@ From a writable folder containing PETSGI-X16.PRG, x16net.bin, and your R49 ROM:
 
     x16emu -rom rom.bin -serialcard -fsroot . -prg PETSGI-X16.PRG -run
 
-From the URL prompt, Enter opens the hello-world demo. Choose A for the readings
+From the URL prompt, Enter opens the hello-world demo in the standard build or the catalog in the catalog build. Choose A for the readings
 or 1 for a fresh server timestamp. To try the catalog pilot, enter
 `http://89.40.31.51/cgi-bin/catalog.cgi` with loader protocol 3.
 

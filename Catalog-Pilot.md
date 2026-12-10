@@ -1,6 +1,8 @@
 # Catalog Pilot
 
-Enter `http://89.40.31.51/cgi-bin/catalog.cgi` in X16 loader protocol 3.
+Press Enter in the catalog loader build to open
+`http://89.40.31.51/cgi-bin/catalog.cgi`. The standard loader also accepts
+this URL when typed at the prompt.
 
 | Menu path | Program |
 | --- | --- |
