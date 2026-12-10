@@ -1,0 +1,24 @@
+# Capabilities and Tested Platforms
+
+| Platform or profile | Status |
+| --- | --- |
+| Commander X16 with R49 ROM, serial-network overlay 0.2.1, and x16net ABI 1 | Emulator tested for the hello menu, About, both readings, Back, and the server clock |
+| Physical X16 serial card | Hardware verification pending |
+| Commodore PET 40-column and PETdisk MAX | Earlier renderer and binding retained; Perl regression fixtures |
+| Commodore 64 and Meatloaf | Earlier binding retained; Perl regression fixtures |
+
+The common code describes pages and serializes BASIC program records. The X16
+target owns the $0801 address, display text, keyboard menu code, and resident
+loader calls. PET 40-column and C64 profiles remain separate. A binding owns
+delivery and request mechanics. The
+[original PETdisk specification](https://github.com/retrodores/PETSGI/blob/master/docs/PETDISK-PROTOCOL.md)
+explains length and ranged reads for that binding.
+
+The reference server is Apache CGI with CGI::Tiny and Dispatch::Fu. Follow
+the [commits on main](https://github.com/oodler577/p5-PETSGI/commits/main/)
+for feature changes.
+
+The catalog pilot was also verified on the R49 serial-network emulator. It
+launched the prebuilt BASIC greeting and animated Matrix Digital Rain using
+the original 1,560-byte upstream PRG. All 140 Perl tests passed at
+[14f36d0](https://github.com/oodler577/p5-PETSGI/commit/14f36d09f674cb6bc911f78cee070947e5ee01f9).

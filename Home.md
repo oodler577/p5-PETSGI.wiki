@@ -1,1 +1,12 @@
-Welcome to the p5-PETSGI wiki!
+# PETSGI
+
+PETSGI serves executable BASIC pages from a Perl CGI. The active demo uses
+Commander X16 with an R49 ROM and the serial-network emulator overlay.
+
+- [Quick Start](Quick-Start)
+- [Capabilities and Tested Platforms](Capabilities-and-Tested-Platforms)
+- [CGI and Wire Specification](CGI-and-Wire-Specification)
+- [Page DSL and Response Sources](Page-DSL-and-Response-Sources)
+- [Examples and Catholic Social Teaching](Examples-and-Catholic-Social-Teaching)
+- [Catalog Pilot](Catalog-Pilot)
+- [Source repository](https://github.com/oodler577/p5-PETSGI)
