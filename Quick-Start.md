@@ -2,7 +2,7 @@
 
 Install the Perl dependencies in the source tree's cpanfile, then run
 `perl Makefile.PL` and `make test`. See the
-[X16 loader README](https://github.com/oodler577/p5-PETSGI/blob/main/client/x16/README.md)
+[X16 loader README](https://github.com/oodler577/p5-PETSGI/blob/main/client/x16/serialcard/README.md)
 for Prog8, 64tass, x16net, and the serial-network overlay.
 
 From a writable folder containing PETSGI-X16.PRG, x16net.bin, and your R49 ROM:

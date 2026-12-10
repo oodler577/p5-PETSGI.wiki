@@ -20,7 +20,9 @@ printable ASCII characters. An empty list displays NO CHOICES and accepts
 Enter or Q to exit. Use selected to set the one-based active row when
 rendering a page, for example on return from a title's details.
 
-The X16 target uses the loader mailbox to request the selected page. PET40
+The X16 target uses a reverse-video selection and the loader mailbox. A
+list can supply previous and next destinations for arrow-key navigation
+across groups of rows. PET40
 and C64 render the same cursor interaction into BASIC at their respective
 load addresses. Supply an action callback to their render methods. It
 takes the destination name and returns BASIC statements that perform that

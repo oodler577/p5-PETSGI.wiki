@@ -1,14 +1,14 @@
 # X16 Files
 
-Build the catalog-specific loader with make x16files in client/x16.
+Build the catalog-specific loader with make x16files in client/x16/serialcard.
 Keep PETSGI-X16FILES.PRG beside x16net.bin. Start the serial-card emulator
 and press Enter at the loader prompt to open the configured x16files CGI.
 
 On the CGI, press Up and Down to select a category or title and Enter to
-open it. Title lists are alphabetical and have eight titles per page.
-Left Arrow or B goes back to the originating page and restores the
-highlight. Runnable only limits the listing to packages explicitly
-reviewed for standalone use.
+open it. The list shows verified standalone PRGs. Up and Down cross the boundaries
+between groups of 15 titles. Left Arrow or B goes back and restores the
+highlight. If a page load fails, press R to retry or Left Arrow to dismiss
+the failure and keep browsing.
 
 ## Prepare the index
 
@@ -16,7 +16,7 @@ Download the authorized X16 Files launcher.json to a local file. The
 preparation command takes a schema-1 feed, an operator review JSON file,
 and an existing output directory.
 
-    perl examples/prepare-x16files.pl launcher.json reviewed.json /path/to/x16files
+    perl server/x16/apps/x16files/prepare-x16files.pl launcher.json reviewed.json /path/to/x16files
 
 Use an empty JSON object for a metadata-only index. Reviews are keyed by
 appid and one-based package number. A review can supply a display label
@@ -32,7 +32,7 @@ The command reads a single selected member and writes only its verified
 bytes. It writes the index last so a failed review leaves the previous
 index available. The CGI needs the index.json file and digest-named PRGs
 under PETSGI_X16FILES_ROOT, which defaults to x16files alongside cgi-bin.
-Place x16files-details.tt alongside x16files.cgi to enable it via
+Use the fragment under server/x16/apps/x16files and enable it via
 PETSGI_X16FILES_TT. The default uses inline page text.
 
 - [X16 Files catalog and data-use terms](https://github.com/retrodores/x16files.com#data-use)
@@ -40,8 +40,8 @@ PETSGI_X16FILES_TT. The default uses inline page text.
 
 ## Public example
 
-The DC VM serves the 227-title launcher feed snapshot under its nine
-original categories. Matrix-style Digital Rain Screensaver is the first
+The DC VM indexes the full launcher feed and displays categories with a
+verified standalone PRG. Matrix-style Digital Rain Screensaver is the first
 reviewed live package. Its downloaded direct PRG was staged byte-for-byte
 and ran in the serial-card emulator. ZIP extraction and execution were
 also exercised with the PETSGI Countdown example packaged under a nested
@@ -49,4 +49,9 @@ ZIP member path. Packages like X16 Gopher that require another file remain
 browseable with a dependency note after review.
 
 - [PETSGI-X16FILES.zip](http://89.40.31.51/downloads/PETSGI-X16FILES.zip)
-- [X16 Files CGI](http://89.40.31.51/cgi-bin/x16files.cgi)
+- [X16 Files CGI](http://89.40.31.51/cgi-bin/x16/serialcard/x16files.cgi)
+
+The scrolling test used a private 32-title fixture. It crossed the first
+group boundary in both directions, restored the selected row on Back,
+and launched Countdown. A simulated HTTP 503 left a retry prompt on
+screen, and Retry successfully reopened the selected category.
