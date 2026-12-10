@@ -55,3 +55,8 @@ The scrolling test used a private 32-title fixture. It crossed the first
 group boundary in both directions, restored the selected row on Back,
 and launched Countdown. A simulated HTTP 503 left a retry prompt on
 screen, and Retry successfully reopened the selected category.
+
+The scrolling test used a private 32-title fixture. It crossed the first
+group boundary in both directions, restored the selected row on Back,
+and launched Countdown. A simulated HTTP 503 left a retry prompt on
+screen, and Retry successfully reopened the selected category.
