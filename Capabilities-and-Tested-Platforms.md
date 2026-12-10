@@ -2,7 +2,7 @@
 
 | Platform or profile | Status |
 | --- | --- |
-| Commander X16 with R49 ROM, serial-network overlay 0.2.1, and x16net ABI 1 | Emulator tested for the hello menu, About, both readings, Back, and the server clock |
+| Commander X16 with R49 ROM, serial-network overlay 0.2.1, and x16net ABI 1 | Emulator tested for the hello menu, About, both readings, B and Left-arrow Back, the server clock, and launching catalog PRGs |
 | Physical X16 serial card | Hardware verification pending |
 | Commodore PET 40-column and PETdisk MAX | Earlier renderer and binding retained; Perl regression fixtures |
 | Commodore 64 and Meatloaf | Earlier binding retained; Perl regression fixtures |

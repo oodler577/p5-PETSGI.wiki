@@ -7,6 +7,7 @@
 | `text_file(PATH, NAME => VALUE)` | Append each line from a local text file, replacing named `{{NAME}}` fields |
 | `menu(KEY => [LABEL, DESTINATION], ...)` | Show a keyboard menu. Keys are uppercase letters or digits. An item with just a label ends the BASIC page |
 | `go(page => NAME)` | Name the next executable page at the current CGI |
+| `back(page => NAME)` | Return to the specified parent. Use it as the destination of the B menu item. The X16 page accepts both B and cursor-left. |
 
     page {
         text 'PETSGI PROGRAM CATALOG';
