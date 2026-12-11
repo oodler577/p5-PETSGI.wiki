@@ -29,3 +29,13 @@ describe a document for another target renderer.
 - [Rerum Novarum](https://www.vatican.va/content/leo-xiii/en/encyclicals/documents/hf_l-xiii_enc_15051891_rerum-novarum.html)
 - [Magnifica Humanitas](https://www.vatican.va/content/leo-xiv/en/encyclicals/documents/20260515-magnifica-humanitas.html)
 
+
+## 80×60 layout
+
+The protocol 4 readers use 78 columns and up to 54 rows for the page body.
+Navigation sits on row 59. Long lists can show 54 choices at once.
+The same PRGs and x16net.bin can open the new server-rendered pages.
+
+- [Wikipedia long article](http://89.40.31.51/screenshots/wikipedia-fullscreen.png)
+- [Wikipedia section links](http://89.40.31.51/screenshots/wikipedia-links.png)
+- [POD code showing case and indentation](http://89.40.31.51/screenshots/pod-fullscreen.png)
