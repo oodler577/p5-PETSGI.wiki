@@ -1,14 +1,15 @@
 # X16 readers
 
-Unpack the ZIP into a writable folder. Keep the PRG and x16net.bin together.
+Unpack a ZIP into a writable folder, or download the PRG and the shared
+[x16net.bin](http://89.40.31.51/downloads/x16net.bin) into that same folder.
 Start the R49 serial-card emulator with the PRG and press Enter at the
 default URL.
 
-| Download | Contents |
-| --- | --- |
-| [PETSGI-WIKIPEDIA.zip](http://89.40.31.51/downloads/PETSGI-WIKIPEDIA.zip) | Live English Wikipedia, section contents, paging, and followable internal links. |
-| [PETSGI-POD.zip](http://89.40.31.51/downloads/PETSGI-POD.zip) | Installed documentation for PETSGI, Dispatch::Fu, and Util::H2O::More. |
-| [PETSGI-READINGS.zip](http://89.40.31.51/downloads/PETSGI-READINGS.zip) | Attributed readings and project commentary on Rerum Novarum and Magnifica Humanitas. |
+| PRG | ZIP with x16net.bin | Contents |
+| --- | --- | --- |
+| [PETSGI-WIKIPEDIA.PRG](http://89.40.31.51/downloads/PETSGI-WIKIPEDIA.PRG) | [PETSGI-WIKIPEDIA.zip](http://89.40.31.51/downloads/PETSGI-WIKIPEDIA.zip) | Live English Wikipedia, section contents, paging, and followable internal links. |
+| [PERLDOC.PRG](http://89.40.31.51/downloads/PERLDOC.PRG) | [PERLDOC.zip](http://89.40.31.51/downloads/PERLDOC.zip) | Installed documentation for PETSGI, Dispatch::Fu, and Util::H2O::More. |
+| [PETSGI-READINGS.PRG](http://89.40.31.51/downloads/PETSGI-READINGS.PRG) | [PETSGI-READINGS.zip](http://89.40.31.51/downloads/PETSGI-READINGS.zip) | Attributed readings and project commentary on Rerum Novarum and Magnifica Humanitas. |
 
 Use Up and Down to select, Enter to open, and Left or B to return. Reader
 pages also accept N, P, and C for Next, Previous, and Contents. Wikipedia
