@@ -16,3 +16,4 @@ Commander X16 with an R49 ROM and the serial-network emulator overlay.
 - [Portable cursor menu widgets](Cursor-Menus)
 
 - [Platforms and access methods](Platforms-and-Access)
+- [CPAN release preparation](CPAN)
