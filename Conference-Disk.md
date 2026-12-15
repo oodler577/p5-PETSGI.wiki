@@ -74,3 +74,30 @@ trial. The code uses no AI runtime.
 [Editable 25-slide draft](https://chatgpt.com/space/page_cb057f87b4588191a79e612e460e1209)
 with speaker notes, application code, architecture and screenshots.
 Export PowerPoint from the presentation UI for Google Slides import.
+
+## Final rehearsal checkpoint
+
+207 tests pass both from the source checkout and a fresh Dist::Zilla
+scratch build. Apache configtest passed and all six existing X16 CGI
+applications returned successful responses after deployment.
+BIRTHDAY and the updated PCCDEMO were also run on emulated PET 4032.
+The 66-resource X16 test disk exercised the 54-row asset-backed menu,
+next-page navigation, previous-page navigation and R refresh via the
+actual serialcard emulator. The temporary test endpoint was removed.
+Meatloaf HEAD now resolves both files and directories: HELLO length 70,
+directory length 370, matching the GET lengths. The actual IEC demo
+still requires compatible hardware/emulator support.
+
+[Fallback screenshots and transcripts ZIP](http://89.40.31.51/downloads/PETSGI-PCC-FALLBACK.zip).
+
+## Conference rehearsal checklist
+
+1. Verify network access from the presentation machine to the public IP.
+2. Run PETSGI-FILES.PRG on X16 with x16net.bin, Return for default URL.
+3. Select ABOUT, rerun loader, select MATRIX, then BIRTHDAY.
+4. On PET, back up the original config, configure device 10, confirm
+   Wi-Fi and list the directory. LOAD HELLO, NOW, CASCADE, BIRTHDAY.
+   Reload NOW for a new timestamp. If necessary use full .PRG names.
+5. Prepare fallback ZIP and slide deck offline before the talk.
+6. Mark physical PET verification and any discovered hardware limitations
+   in the wiki and slides. No claim of IEC verification yet.

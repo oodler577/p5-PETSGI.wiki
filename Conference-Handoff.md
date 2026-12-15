@@ -36,3 +36,15 @@ confirm external reachability from Brett's network; test X16 long-list
 pagination in emulator and refresh after changes; test physical PET
 BIRTHDAY, update talk screenshots and claims. Meatloaf HEAD and real IEC
 remain bonus, timebox. Do not alter the live X16Files reference server.
+
+# Handoff checkpoint 3 - Dec 15, 2026
+
+Main fc5ac2b, wiki updated. 207 source and distribution tests pass.
+Actual X16 long-list next, previous and R refresh requests observed;
+test fixture removed from public CGI. PET BIRTHDAY and updated PCCDEMO
+ran in VICE. Meatloaf HEAD length verified (file and directory).
+Fallback evidence: http://89.40.31.51/downloads/PETSGI-PCC-FALLBACK.zip
+Draft presentation saved; 25 editable slides with screenshots/notes.
+No CPAN release was published. Physical PET and actual X16 IEC are
+the outstanding hardware-dependent items. Independent external
+reachability from Brett's machine remains to be confirmed.
