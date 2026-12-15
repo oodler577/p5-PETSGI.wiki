@@ -17,3 +17,6 @@ Commander X16 with an R49 ROM and the serial-network emulator overlay.
 
 - [Platforms and access methods](Platforms-and-Access)
 - [CPAN release preparation](CPAN)
+
+- [[Conference Disk]] — PCC demo, downloads, results and developer guidance.
+- [[Conference Handoff]] — Recovery checkpoints and remaining work.

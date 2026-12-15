@@ -14,3 +14,25 @@ AGENTS.md, deployment instructions, birthday walkthrough, presentation
 draft and speaker notes. Meatloaf is bonus; target is now configurable.
 Reference https://x16files.com/ml/ (Brett owns it).
 Do not claim physical hardware or actual IEC testing until performed.
+
+# Handoff checkpoint 2 - Dec 15, 2026
+
+Main commit 8ef0606 includes updated framework, agent and extension PODs,
+BIRTHDAY.PRG, X16 Meatloaf CGI and generated PRG validation utility.
+204 tests pass. Dist::Zilla built a scratch distribution without upload.
+Existing 0.001 release archive and tag remain untouched.
+See Conference Disk for exact results, links and limitations.
+
+Emulator evidence on DC VM:
+- /tmp/pcc-pet-rehearsal/{hello,about,cascade,history,now}.png
+- /tmp/pcc-x16-live/{menu,about,matrix,birthday,status-back}.png
+- /tmp/pcc-x16-live/{birthday,matrix,status}.log
+- /tmp/pcc-live/ contains HTTP-reconstructed PRGs and config.
+- /tmp/pcc-meatloaf-reference.prg, /tmp/pcc-ml-petsgi-dir.prg
+
+Draft presentation: https://chatgpt.com/space/page_cb057f87b4588191a79e612e460e1209
+Next: Brett physical PET setup, record exact firmware and commands;
+confirm external reachability from Brett's network; test X16 long-list
+pagination in emulator and refresh after changes; test physical PET
+BIRTHDAY, update talk screenshots and claims. Meatloaf HEAD and real IEC
+remain bonus, timebox. Do not alter the live X16Files reference server.
