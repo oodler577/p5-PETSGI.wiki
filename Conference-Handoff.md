@@ -48,3 +48,22 @@ Draft presentation saved; 25 editable slides with screenshots/notes.
 No CPAN release was published. Physical PET and actual X16 IEC are
 the outstanding hardware-dependent items. Independent external
 reachability from Brett's machine remains to be confirmed.
+
+
+## X16 Files loader-4 repair (December 15)
+
+The previously published catalog ZIP contained loader 3 and a stale
+4 KiB catalog restriction. Loader 4 was rebuilt and deployed. The
+catalog's review preparation and runtime share X16 validation and
+honor loader version. A changed review now triggers index refresh.
+The [current ZIP](http://89.40.31.51/downloads/PETSGI-X16FILES.zip)
+and [X16 Files wiki](X16-Files) document the new behavior. The exact
+catalog version of Rail Gunner (35,006 bytes) runs from the public CGI
+through the new loader, with an exact staged SHA-256 match and title/game
+screens. Ten direct titles are reviewed (seven new).
+
+DC VM checkout: /root/projects/p5-PETSGI. Evidence and predeployment
+backup: /root/projects/petsgi-evidence/2026-12-15-x16files-loader4. The next catalog
+work is contiguous standalone BASIC beyond 4 KiB, ZIP packages and
+assets, and any later physical serial-card checks. The conference
+PETdisk MAX and Meatloaf demonstrations are otherwise unchanged.
