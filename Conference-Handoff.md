@@ -138,3 +138,18 @@ highlighted, with all 26 slide responses checked and 607 assertions
 passing. Actual R49 screenshots and successful navigation/quit
 transcript in /root/projects/petsgi-evidence/2026-12-16-talk-highlight.
 Live CGI updated; no client rebuild required. See [[Conference Talk]].
+
+### Dec 16 — application anatomy and app-specific welcome screens
+Main 57ee52b. Both talks are now 27 slides; slide 14 explains the client
+ZIP/CGI pairs, slide 23 is Santa. All ten native launchers rebuilt from
+common loader.p8 and configure-loader.pl: Enter/URL edit/Quit, local
+intro/title/motif/palette, no splash on later page requests. All ten
+reached their default CGI in actual R49, TOC selected slide 14; Q without
+staging a response and alternate HTTP URL execution verified.
+667 assertions passed. All current ZIPs and PRGs republished and
+byte-compared over HTTP from DC VM; older fallback bundles preserved.
+See [[Application Anatomy]] for links and agent guidance.
+Durable logs, screenshots, package script and previous download backups:
+ /root/projects/petsgi-evidence/2026-12-16-welcome
+No additional Apache settings required. Windows acceptance and physical
+PET/IEC testing remain open.

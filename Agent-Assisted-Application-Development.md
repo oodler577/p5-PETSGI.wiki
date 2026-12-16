@@ -52,7 +52,8 @@ Keep application code and data understandable and editable by a human.
 Confirm real HTTP headers, Content-Length, PRG start/line linkage,
 memory limits, navigation and rendering in the actual target emulator.
 Do not claim untested hardware compatibility. Supply a runnable ZIP
-with matching driver, default URL, install/run instructions, tests,
+with matching driver, default URL, app-specific welcome screen,
+install/run instructions, tests,
 limitations and evidence. Update repo POD/AGENTS.md and wiki, and
 create a handoff checkpoint. Ask before deploying unless authorized.
 ```
@@ -60,3 +61,15 @@ create a handoff checkpoint. Ask before deploying unless authorized.
 The programmer reviews the result and makes decisions; an agent should
 ask about ambiguity rather than inventing requirements. Plan for other
 targets by separating their semantic models from concrete renderers.
+
+## Build an app-specific X16 welcome screen
+
+See [[Application Anatomy]] for the client ZIP/CGI pairing. Add a profile
+in client/x16/serialcard/configure-loader.pl and a Makefile target,
+reusing loader.p8. Choose title, descriptions, motif and palette with the
+human. The default points to the matching CGI. Native pages after Enter
+are generated server-side; do not bake app logic into the splash.
+Test Return, U (editable HTTP destination), Q/Escape and subsequent
+navigation; preserve the selected transport's tested limits. Distribute
+a new matching ZIP when the local welcome changes. Do not assume this
+X16 client UI is available on PET or IEC devices.

@@ -27,3 +27,5 @@ Commander X16 with an R49 ROM and the serial-network emulator overlay.
 
 - [[Conference Talk]] — the talk delivered as a native X16 application.
 - [[Agent Assisted Application Development|Agent-Assisted-Application-Development]] — how humans direct agents to build and verify applications using PETSGI.
+
+- [[Application Anatomy]] — app-specific client packages, CGI entries, native launch screens and verification.
