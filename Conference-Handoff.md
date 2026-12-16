@@ -130,3 +130,11 @@ were not altered. The editable deck is the PETSGI presentation in
 ChatGPT (26 slides, slide 22 Santa screenshot). The text transcription
 is in server/x16/apps/talk/slides.json; keep both synchronized if the
 human changes the talk.
+
+### Dec 16 — syntax-highlighted presentation
+Main 08bb566: preformatted gained optional Perl/BASIC language metadata,
+a small semantic display lexer and X16 palette. Nine code examples
+highlighted, with all 26 slide responses checked and 607 assertions
+passing. Actual R49 screenshots and successful navigation/quit
+transcript in /root/projects/petsgi-evidence/2026-12-16-talk-highlight.
+Live CGI updated; no client rebuild required. See [[Conference Talk]].

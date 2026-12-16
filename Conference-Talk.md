@@ -41,3 +41,20 @@ the final 40x30 slide and 80x60 color-highlighted TOC screenshots in
 the final screen-mode adjustment. The Windows launcher and real hardware
 remain for Brett's own acceptance. No existing downloadable PRG was
 replaced, and no Apache configuration change was needed.
+
+## Native syntax highlighting
+
+The nine Perl and BASIC examples are now syntax-highlighted on the
+native black screen: cyan keywords/API names, green strings, light-blue
+variables, yellow numbers and light-gray comments. Source characters,
+indentation and wrapped spans are preserved. Annotate a JSON code block
+with "language": "perl" or "language": "basic"; the Perl DSL equivalent
+is preformatted($code, language => 'perl'). Unannotated data, raw bytes
+and HTTP examples remain plain. The simple display lexer produces
+semantic spans; only the X16 deck renderer currently colors them. It is
+not a full Perl or BASIC parser.
+
+[Actual BASIC screenshot](http://89.40.31.51/downloads/talk/basic.png)
+and [actual Perl screenshot](http://89.40.31.51/downloads/talk/perl.png).
+Verified live in R49; all 26 PRG responses still pass link-chain checks,
+and the full suite passed 607 assertions. The original ZIP is unchanged.
