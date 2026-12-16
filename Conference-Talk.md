@@ -73,3 +73,15 @@ the subsequent 27 slides remain server-generated.
 See [[Application Anatomy]]. Main 57ee52b; the 27-item TOC was traversed
 using the actual R49 emulator to select and display slide 14. All ten
 launchers opened their default apps; 667 assertions passed.
+
+## Switching presentations during the talk
+
+The conventional presentation now displays the matching 01/27 to 27/27
+slide numbers and syntax-highlighted, editable dark code panels. Its
+content, including the cover author/date, matches the 27 X16 slides.
+The conventional Santa screenshot is intentionally absent from the
+text-only X16 version. On X16 press T for contents, select the matching
+number and press Return; use N/P to continue. In PowerPoint slideshow
+mode type the matching number and press Enter. This is manual switching,
+not automatic synchronization of playback position. No new client ZIP
+is needed for this update.

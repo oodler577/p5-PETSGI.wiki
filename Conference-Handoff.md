@@ -153,3 +153,13 @@ Durable logs, screenshots, package script and previous download backups:
  /root/projects/petsgi-evidence/2026-12-16-welcome
 No additional Apache settings required. Windows acceptance and physical
 PET/IEC testing remain open.
+
+### Dec 16 — synchronized talk for live switching
+The editable conventional talk was saved with numbers 01/27–27/27 and
+nine syntax-highlighted Perl/BASIC examples using the same lexer roles
+as the X16. Compared all 27 titles, text, code and numbers against
+slides.json, and confirmed the deployed JSON matches the repo SHA-256.
+The conventional cover includes the X16 cover author/date; the Santa
+screenshot remains conventional-only. The X16 277-assertion talk test
+passed. Use T and numbered TOC on X16, or type the slide number in
+PowerPoint presentation mode. No loader or server changes necessary.
