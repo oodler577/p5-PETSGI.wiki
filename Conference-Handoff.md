@@ -105,3 +105,19 @@ CGI update; R2 ZIP remains the client. Both standalone music routines now
 poll clocks instead of WAI. Actual R49 playback, navigation, rock install
 and Q return passed locally; 271 assertions passed. User listening test
 on Windows still pending. Repo commit 6186af4. See Christmas-Edition.
+
+# Handoff checkpoint — Dec 16, 2026 (conference talk and agent guidance)
+
+Brett confirmed Santa's Good List and its screenshot; the editable
+conference deck now includes it as slide 22. The 26-slide text-only
+version is deployed at /cgi-bin/x16/serialcard/talk.cgi and available
+as http://89.40.31.51/downloads/PETSGI-TALK.zip. Source is the JSON and
+CGI documented in [[Conference Talk]], with a reusable deck_screen
+reader helper. New loader differs only in its default CGI URL.
+Tested all slide PRGs for proper load addresses/link chains and complete
+navigation model; full suite 587 assertions. See
+/root/projects/petsgi-evidence/2026-12-16-talk for evidence and backup.
+The project now explicitly documents human-directed AI-assisted app
+development in AGENTS.md, AgenticDevelopment POD and
+[[Agent Assisted Application Development|Agent-Assisted-Application-Development]].
+Hardware PET/IEC checks remain distinct from emulator checks.
