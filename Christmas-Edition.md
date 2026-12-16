@@ -1,6 +1,6 @@
 # Christmas Edition 2026
 
-[Download PETSGI-CHRISTMAS.zip](http://89.40.31.51/downloads/PETSGI-CHRISTMAS.zip)
+[Download PETSGI-CHRISTMAS-R2.zip](http://89.40.31.51/downloads/PETSGI-CHRISTMAS-R2.zip)
 or [PETSGI-CHRISTMAS.PRG](http://89.40.31.51/downloads/PETSGI-CHRISTMAS.PRG)
 with the matching [x16net.bin](http://89.40.31.51/downloads/x16net.bin).
 
@@ -21,16 +21,22 @@ Press Enter at the URL prompt. Up/Down, Enter; Left/B returns when available.
   matched SHA-256 after installation from the live CGI. Game reported
   PLAY READY; F2 and Space exercised. Z and / flip, M toggles music, Q/Esc exits.
 - Jingle Bells: rendered from Perl as tokenized R49 PSGPLAY BASIC.
-  Completed playback with captured nonzero audio; Left returned to home.
-- Carol of the Bells: existing native rock audition, five files, 91,993
-  bytes total, exact digest matches, PLAY and DONE observed. Q returns to BASIC.
+  Completed playback with captured nonzero audio; Left returned to home. R2 uses a gentler triangle waveform.
+- Carol of the Bells: native triangle-wave BASIC melody by default;
+  the original rock audition remains selectable. Five files, 91,993
+  bytes total, exact digest matches, PLAY and DONE observed for the
+  original audition. Q returns to BASIC.
 - Rail Gunner and catalog pages reuse reviewed direct PRG handlers.
-- Nativity paraphrase, Rerum Novarum and Magnifica Humanitas references.
+- Nativity paraphrase from Luke 2.
 
 Tests ran against the live DC VM Apache CGI using the actual networking
 emulator from the DC VM. External reachability from a separate network
 still depends on Brett's test. The Pinball transfer took roughly 2–3 minutes,
-and the emulator screen was black during parts of the file transfer.
+and revision 2 keeps the progress display visible during serial transfer.
+The first build cleared the screen when the loader switched character
+modes on each request. R2 changes charset only at the URL prompt and
+suppresses the loader message that overwrote the progress bar.
+[Actual mid-transfer screenshot](http://89.40.31.51/catalog/evidence/christmas-progress.png).
 After a standalone game, restart PETSGI from the original directory.
 The package is installed in a new directory on writable device 8.
 
@@ -60,3 +66,16 @@ restarts, or automatic return from standalone programs. Per asset limit
 Source and preparation:
 [docs/CHRISTMAS.md](https://github.com/oodler577/p5-PETSGI/blob/main/docs/CHRISTMAS.md).
 See also the Perl keyword and cookbook POD. No release uploaded to CPAN.
+
+## Revision 2 test results
+
+All 39 Pinball files matched SHA-256 and the game reached PLAY READY
+with persistent, visible progress in the local R49 test. The latest
+loader removes output that overwrote the progress bar; the original
+Carol package completed on that exact loader. Native Jingle and Carol
+melodies completed and returned to their respective menus. 268 Perl
+tests passed. The original rock audition is byte-identical; its tone
+is unchanged. If all audio is scratchy in the Windows emulator, compare
+the standalone game in the same profile and try -abufs 64. The user's
+external PC reached the deployed CGI; earlier logs recorded successful
+responses for 10 of 39 Pinball files before the transfer stopped.

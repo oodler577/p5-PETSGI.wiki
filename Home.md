@@ -7,7 +7,7 @@ Commander X16 with an R49 ROM and the serial-network emulator overlay.
 - [Capabilities and Tested Platforms](Capabilities-and-Tested-Platforms)
 - [CGI and Wire Specification](CGI-and-Wire-Specification)
 - [Page DSL and Response Sources](Page-DSL-and-Response-Sources)
-- [Examples and Catholic Social Teaching](Examples-and-Catholic-Social-Teaching)
+- [Examples and Readings](Examples-and-Readings)
 - [Catalog Pilot](Catalog-Pilot)
 - [Source repository](https://github.com/oodler577/p5-PETSGI)
 

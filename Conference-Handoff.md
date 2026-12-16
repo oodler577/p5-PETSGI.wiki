@@ -81,3 +81,18 @@ Evidence and deployment backup are in
 The public conference and other prior client downloads remain available.
 Next: Brett's physical PET setup and conference slide update tomorrow.
 Do not describe physical PET or real IEC tests as complete.
+
+# Handoff checkpoint — Dec 16, 2026 (Christmas R2 fixes)
+
+Main 2e6ddab; 268 tests. User reported flicker and scratchy audio.
+Root cause of video flicker was CHROUT ISO mode switches on each
+resident loader request, which cleared the display. Fixed and visually
+verified during an actual 39-file installation; all hashes matched
+and Pinball reached PLAY READY. The newly generated Jingle and Carol
+triangle-wave melodies reduce high-frequency energy; original rock
+audition remains selectable, unchanged. User confirmed R49 overlay,
+8 MHz and 2 MiB. Native audio playback on the user's Windows emulator
+still needs testing. Christmas hub retains Luke reading; extra
+philosophical labels were removed. R2:
+http://89.40.31.51/downloads/PETSGI-CHRISTMAS-R2.zip
+Evidence: /root/projects/petsgi-evidence/2026-12-16-christmas-r2.
