@@ -10,3 +10,5 @@ The Christmas Edition presents a short Nativity reading from Luke 2.
 
 - [Rerum Novarum](https://www.vatican.va/content/leo-xiii/en/encyclicals/documents/hf_l-xiii_enc_15051891_rerum-novarum.html)
 - [Magnifica Humanitas](https://press.vatican.va/content/leo-xiv/en/encyclicals/documents/20260515-magnifica-humanitas.html)
+
+- [Santa Good List](Santa-Good-List) — X16 form submission, persistent records and two checks.

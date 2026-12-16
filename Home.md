@@ -22,3 +22,5 @@ Commander X16 with an R49 ROM and the serial-network emulator overlay.
 - [[Conference Handoff]] — Recovery checkpoints and remaining work.
 
 - [[Christmas Edition]] — native festive X16 hub, music and multi-file package launch.
+
+- [[Santa Good List]] — a festive writable SQLite application with form and progress widgets.
