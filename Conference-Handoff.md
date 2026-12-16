@@ -121,3 +121,12 @@ The project now explicitly documents human-directed AI-assisted app
 development in AGENTS.md, AgenticDevelopment POD and
 [[Agent Assisted Application Development|Agent-Assisted-Application-Development]].
 Hardware PET/IEC checks remain distinct from emulator checks.
+
+Final checkpoint: main 9cf98b2, live application and ZIP verified in
+R49 serialcard with larger 40x30 slide text and an 80x60 highlighted
+TOC. Final evidence in the talk checkpoint's final/ directory;
+test-talk-result is 0 and test-talk.log says PASS. Existing loaders
+were not altered. The editable deck is the PETSGI presentation in
+ChatGPT (26 slides, slide 22 Santa screenshot). The text transcription
+is in server/x16/apps/talk/slides.json; keep both synchronized if the
+human changes the talk.

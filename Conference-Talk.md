@@ -29,3 +29,15 @@ linked lines. Tests cover every slide's navigation and TOC focus.
 The presentation screenshot used in the conventional deck was confirmed
 by Brett. The text-only deck contains no screenshot data. See
 [[Agent Assisted Application Development|Agent-Assisted-Application-Development]] and [[Conference Handoff]].
+
+## Evidence (December 16)
+
+Main commit 9cf98b2. The actual R49 emulator (8 MHz, 2 MiB, serialcard)
+ran the new ZIP. Verified cover, next twice, previous, TOC focus, selected
+slide, TOC jump to Santa, left back and Q returning to READY. Captured
+the final 40x30 slide and 80x60 color-highlighted TOC screenshots in
+/root/projects/petsgi-evidence/2026-12-16-talk/final. Full suite passed
+587 assertions; focused deck/reader suite passed 283 assertions after
+the final screen-mode adjustment. The Windows launcher and real hardware
+remain for Brett's own acceptance. No existing downloadable PRG was
+replaced, and no Apache configuration change was needed.
