@@ -20,18 +20,17 @@ Press Enter at the URL prompt. Up/Down, Enter; Left/B returns when available.
   the unaltered 35,242-byte startup PRG and original notices. All files
   matched SHA-256 after installation from the live CGI. Game reported
   PLAY READY; F2 and Space exercised. Z and / flip, M toggles music, Q/Esc exits.
-- Jingle Bells: rendered from Perl as tokenized R49 PSGPLAY BASIC.
-  Completed playback with captured nonzero audio; Left returned to home. R2 uses a gentler triangle waveform.
+- Jingle Bells: rendered from Perl as tokenized R49 PSGNOTE BASIC.
+  R3 server update uses jiffy clock polling rather than the PSGPLAY sleep loop. Completed playback and Left returned to home.
 - Carol of the Bells: native triangle-wave BASIC melody by default;
-  the original rock audition remains selectable. Five files, 91,993
-  bytes total, exact digest matches, PLAY and DONE observed for the
-  original audition. Q returns to BASIC.
+  the rock audition remains selectable. Five files, 92,007 bytes total;
+  the R3 player polls the KERNAL clock, with the original ZSM song,
+  ZSMKit and notices unchanged. PLAY and DONE observed; Q returned to BASIC.
 - Rail Gunner and catalog pages reuse reviewed direct PRG handlers.
 - Nativity paraphrase from Luke 2.
 
 Tests ran against the live DC VM Apache CGI using the actual networking
-emulator from the DC VM. External reachability from a separate network
-still depends on Brett's test. The Pinball transfer took roughly 2–3 minutes,
+emulator from the DC VM. Brett confirmed Pinball runs and its in-game music is clean on his Windows profile. The Pinball transfer took roughly 2–3 minutes,
 and revision 2 keeps the progress display visible during serial transfer.
 The first build cleared the screen when the loader switched character
 modes on each request. R2 changes charset only at the URL prompt and
@@ -79,3 +78,22 @@ is unchanged. If all audio is scratchy in the Windows emulator, compare
 the standalone game in the same profile and try -abufs 64. The user's
 external PC reached the deployed CGI; earlier logs recorded successful
 responses for 10 of 39 Pinball files before the transfer stopped.
+
+
+## R3 audio-only server update (2026-12-16)
+
+Brett reported clean Pinball audio with M enabled but scratchy standalone
+music. Both standalone paths used WAI, whose one-cycle stepping in the
+overlay may produce host-side audio underruns. The R3 server changes
+avoid WAI in both paths: PSGNOTE with BASIC TI polling, and the original
+IRQ-driven ZSMKit rock player with RDTIM polling in the foreground.
+No new loader, archive, CGI dependency, or Pinball change is necessary.
+
+Tested in the local actual R49 overlay: Jingle Bells completed and
+returned home; Carol gentle melody completed and returned to its menu;
+rock audition installed five files, played and returned to BASIC with Q.
+All three WAV captures contained nonzero audio with zero clipped samples.
+Full Perl suite: 271 tests passed. Live HTTP returned the new PSGNOTE
+pages and exact 749-byte rebuilt player. Windows listening verification
+is still pending. The original and new player hashes, build recipe, and
+game source provenance are in docs/CHRISTMAS.md, commit 6186af4.

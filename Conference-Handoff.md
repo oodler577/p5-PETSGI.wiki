@@ -96,3 +96,12 @@ still needs testing. Christmas hub retains Luke reading; extra
 philosophical labels were removed. R2:
 http://89.40.31.51/downloads/PETSGI-CHRISTMAS-R2.zip
 Evidence: /root/projects/petsgi-evidence/2026-12-16-christmas-r2.
+
+
+### December 16 audio update
+
+User confirmed Pinball loaded and game music is clean. R3 is an audio-only
+CGI update; R2 ZIP remains the client. Both standalone music routines now
+poll clocks instead of WAI. Actual R49 playback, navigation, rock install
+and Q return passed locally; 271 assertions passed. User listening test
+on Windows still pending. Repo commit 6186af4. See Christmas-Edition.
