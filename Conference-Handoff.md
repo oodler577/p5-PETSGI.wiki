@@ -67,3 +67,17 @@ backup: /root/projects/petsgi-evidence/2026-12-15-x16files-loader4. The next cat
 work is contiguous standalone BASIC beyond 4 KiB, ZIP packages and
 assets, and any later physical serial-card checks. The conference
 PETdisk MAX and Meatloaf demonstrations are otherwise unchanged.
+
+# Handoff checkpoint — Dec 16, 2026 (Christmas Edition)
+
+Main 106dd57, 261 tests pass. Christmas edition deployed and published:
+http://89.40.31.51/downloads/PETSGI-CHRISTMAS.zip.
+See [[Christmas Edition]] for capabilities, testing and constraints.
+All 39 Pinball and five Carol audition files matched their manifests
+and ran in R49 with 2 MiB; Jingle Bells finished and returned to hub.
+Fixed the MEMTOP bank count bug in the shared bootstrap source.
+Evidence and deployment backup are in
+/root/projects/petsgi-evidence/2026-12-16-christmas.
+The public conference and other prior client downloads remain available.
+Next: Brett's physical PET setup and conference slide update tomorrow.
+Do not describe physical PET or real IEC tests as complete.

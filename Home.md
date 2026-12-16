@@ -20,3 +20,5 @@ Commander X16 with an R49 ROM and the serial-network emulator overlay.
 
 - [[Conference Disk]] — PCC demo, downloads, results and developer guidance.
 - [[Conference Handoff]] — Recovery checkpoints and remaining work.
+
+- [[Christmas Edition]] — native festive X16 hub, music and multi-file package launch.
