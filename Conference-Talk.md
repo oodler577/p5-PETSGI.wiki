@@ -1,7 +1,7 @@
 # Conference talk (on the X16!)
 
 The December 18, 2026 presentation is itself a PETSGI application:
-27 slides, text and Perl/BASIC examples only, including application anatomy, the Santa Good
+29 slides, text and Perl/BASIC examples only, including application anatomy, payload and package limits, the Santa Good
 List slide and three bonus access-method slides. No AI runtime or images.
 
 **[Download PETSGI-TALK.zip](http://89.40.31.51/downloads/PETSGI-TALK.zip)**.
@@ -15,7 +15,7 @@ RAM. Start PETSGI-TALK.PRG and press Return on the application welcome to Enter 
 - Contents: Up/Down highlight, Return opens, B/Left back, Q quit.
 - The deck uses 40x30 native text for legibility and an 80x60 TOC.
 - Each navigation loads and immediately runs server-generated BASIC.
-  TOC uses a 2,943-byte text-label/route asset; no pictures.
+  TOC uses a 3,161-byte text-label/route asset; no pictures.
 
 Source: [talk.cgi](https://github.com/oodler577/p5-PETSGI/blob/main/cgi-bin/x16/serialcard/talk.cgi),
 [editable slides.json](https://github.com/oodler577/p5-PETSGI/blob/main/server/x16/apps/talk/slides.json),
@@ -25,7 +25,7 @@ preformatted, reader_menu and the existing X16 CGI transport.
 Limit 54 slides and 26 body/heading rows per screen; overflow is an
 explicit error. It is X16 loader-4 only; other targets are future work.
 
-All 27 current HTTP slide responses checked for correct BASIC load address and
+All 29 current HTTP slide responses checked for correct BASIC load address and
 linked lines. Tests cover every slide's navigation and TOC focus.
 The presentation screenshot used in the conventional deck was confirmed
 by Brett. The text-only deck contains no screenshot data. See
@@ -85,3 +85,23 @@ number and press Return; use N/P to continue. In PowerPoint slideshow
 mode type the matching number and press Enter. This is manual switching,
 not automatic synchronization of playback position. No new client ZIP
 is needed for this update.
+
+## Current 29-slide conference deck (December 16)
+
+Immediately after slide 14 (application anatomy):
+- Slide 15, How Big Can a Response Be? Current loader 4 budgets:
+  4,096-byte resident BASIC, 38,657-byte reviewed standalone stub,
+  524,288 bytes per data asset, 254-byte encoded form body.
+- Slide 16, When a PRG Needs More Files: reviewed manifest, native installer,
+  device-8 transfers, progress and entrypoint launch. The 39-file Christmas
+  Pinball package illustrates the workflow.
+- Slide 24 includes the [[Christmas Guestbook]] demo; Santa is now slide 25.
+
+Both presentations have matching 01/29–29/29 numbers and identical text,
+titles, and code, with the conventional Santa screenshot retained only in
+the conventional deck. Press T for the numbered X16 TOC, select the matching
+number, Return, and N/P to move. The same client ZIP works; no new loader is
+needed. All 29 live PRGs checked; native emulator selected slides 15/16.
+[Payload limits](http://89.40.31.51/downloads/talk/payload.png) |
+[Multi-file packages](http://89.40.31.51/downloads/talk/assets.png) |
+[29-slide contents](http://89.40.31.51/downloads/talk/toc-29.png).

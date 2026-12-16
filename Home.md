@@ -29,3 +29,5 @@ Commander X16 with an R49 ROM and the serial-network emulator overlay.
 - [[Agent Assisted Application Development|Agent-Assisted-Application-Development]] — how humans direct agents to build and verify applications using PETSGI.
 
 - [[Application Anatomy]] — app-specific client packages, CGI entries, native launch screens and verification.
+
+- [[Christmas Guestbook]] — native X16 public greeting book using SQLite and reusable POST forms.

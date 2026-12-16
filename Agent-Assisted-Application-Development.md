@@ -30,6 +30,7 @@ humans. No AI runtime service is required.
 | Text proxy or documentation | [[X16 Readers]] | reader, section, preformatted, pagination, content menus |
 | Catalog/loader | [[X16 Files]] | Filtered catalog, existing program bytes, audited downloads |
 | Themed app and assets | [[Christmas Edition]] | Native theme, cursor menu, multi-file manifest, progress |
+| Guestbook / append-only shared records | [[Christmas Guestbook]] | Bounded form, cursor list, POST, SQLite and retry idempotency |
 | Editable records | [[Santa Good List]] | Forms, POST, validation, SQLite, two checks, no deletion |
 | Slide deck or guided tour | [[Conference Talk]] | Editable JSON, linear navigation, TOC, native presentation screen |
 
@@ -73,3 +74,5 @@ Test Return, U (editable HTTP destination), Q/Escape and subsequent
 navigation; preserve the selected transport's tested limits. Distribute
 a new matching ZIP when the local welcome changes. Do not assume this
 X16 client UI is available on PET or IEC devices.
+
+New CGI entry points in the distribution use the MIT notice from the existing scripts. Preserve third-party notices and the framework license.

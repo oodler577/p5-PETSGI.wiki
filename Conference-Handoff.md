@@ -163,3 +163,19 @@ The conventional cover includes the X16 cover author/date; the Santa
 screenshot remains conventional-only. The X16 277-assertion talk test
 passed. Use T and numbered TOC on X16, or type the slide number in
 PowerPoint presentation mode. No loader or server changes necessary.
+
+### Dec 16 — guestbook, CGI licensing, payload and asset slides
+
+Main 5ed5f25; new public [[Christmas Guestbook]] client/CGI using the
+existing form-capable loader with native festive UI and SQLite. Actual
+R49 successful signed request with returned postcard and list reload.
+All 17 distributed CGI scripts have complete MIT headers; library and
+third-party asset licenses remain unchanged. Dist::Zilla build inspected,
+all 17 included; no new CPAN release or upload.
+Both conference decks now 29 slides; payload and package workflow are
+15 and 16, X16 demo 24 includes guestbook, Santa screenshot 25.
+Compared every title/text/code/number, 29 live valid PRGs, real X16
+selection and rendering of the two added slides. All 795 assertions
+passed. Guestbook ZIP and screenshots published, previous clients
+untouched. Evidence and backups: /root/projects/petsgi-evidence/2026-12-16-guestbook.
+Windows acceptance and physical PET/IEC testing remain open.

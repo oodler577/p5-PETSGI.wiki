@@ -33,6 +33,7 @@ There is no AI service required at runtime.
 | [PETSGI-FILES.zip](http://89.40.31.51/downloads/PETSGI-FILES.zip) | conference.cgi |
 | [PETSGI-CHRISTMAS.zip](http://89.40.31.51/downloads/PETSGI-CHRISTMAS.zip) | christmas.cgi |
 | [PETSGI-SANTA.zip](http://89.40.31.51/downloads/PETSGI-SANTA.zip) | santa.cgi |
+| [PETSGI-GUESTBOOK.zip](http://89.40.31.51/downloads/PETSGI-GUESTBOOK.zip) | guestbook.cgi |
 | [PETSGI-TALK.zip](http://89.40.31.51/downloads/PETSGI-TALK.zip) | talk.cgi |
 
 ## Extending the client
@@ -42,7 +43,7 @@ profile table configure-loader.pl sets title, two descriptive lines,
 decorative motif, palette, app-specific CGI filename and optional form
 or initialization switches. Profile strings fit 38 ASCII characters.
 Add an explicit Makefile target. Prog8 and 64tass build the corresponding
-PRG, and make launchers builds the ten current profiles. Use existing
+PRG, and make launchers builds the eleven current profiles. Use existing
 transport and renderer APIs; refer to the repository README and AGENTS.md.
 Local splash updates require a new client ZIP; CGI page updates do not.
 The shared code does not mean all targets share an executable or driver.
@@ -63,3 +64,5 @@ editing and successful execution. ZIP integrity and served bytes checked
 from the DC VM; 667 assertions passed. Physical hardware and Brett's
 Windows launcher acceptance remain separate. Historical fallback bundles
 were preserved.
+
+The eleventh launcher is the Christmas Guestbook; see [[Christmas Guestbook]]. MIT notices now accompany all 17 distributed CGI scripts, while the framework remains Perl_5 licensed.
