@@ -33,7 +33,7 @@ opt-in and uses CGI::Tiny and Dispatch::Fu. The X16 form loader uses
 the existing v4 interface plus X-PETSGI-Forms: 1 and a 254-byte
 NUL-terminated POST body at $1EE0. GET/HEAD do not change records.
 All successful application responses are executable tokenized BASIC.
-PET target renderer and PETdisk MAX submit mapping are deferred.
+The PET writable beta now maps its form submission to the original firmware sequential PUT protocol.
 
 ## Verified December 16
 
@@ -58,4 +58,4 @@ No presentation changes were made. Physical PET work remains pending.
 
 ## PET 4032
 
-A [read-only PET edition](PET-Applications) uses the same SQLite model, native 40-column reverse video, cursor navigation, paging and both toys/check state. Write support is explicitly deferred until the emulator exercises real firmware PUT semantics.
+A [read-only PET edition](PET-Applications) uses the same SQLite model, native 40-column reverse video, cursor navigation, paging and both toys/check state. A separate [writable PET edition](PET-Applications#writable-santa-beta-separate-from-the-read-only-edition) is deployed, using the same SQLite database. It requires the write-enabled VICE beta. The read-only edition remains unchanged.
