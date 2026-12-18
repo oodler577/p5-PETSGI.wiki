@@ -179,3 +179,8 @@ selection and rendering of the two added slides. All 795 assertions
 passed. Guestbook ZIP and screenshots published, previous clients
 untouched. Evidence and backups: /root/projects/petsgi-evidence/2026-12-16-guestbook.
 Windows acceptance and physical PET/IEC testing remain open.
+
+
+### Dec 18 — final 50-minute presentation
+
+Both decks now have 39 corresponding slides, with slides 23–38 optional and slide 39 listing 16 direct CGI links. The X16 text deck is deployed; photos and actual CGI landing-page captures remain in the conventional presentation. The writable PET Santa Windows beta 0.1.0-beta.2 passed CI; physical PETdisk MAX writes remain unverified. Full suite: 1,051 assertions passed. See [[Conference Talk]].

@@ -1,8 +1,7 @@
 # Conference talk (on the X16!)
 
 The December 18, 2026 presentation is itself a PETSGI application:
-29 slides, text and Perl/BASIC examples only, including application anatomy, payload and package limits, the Santa Good
-List slide and three bonus access-method slides. No AI runtime or images.
+39 slides, text and Perl/BASIC examples only, with timed hardware and emulator demos, application anatomy, payload and package limits, and direct CGI references. No AI runtime or images.
 
 **[Download PETSGI-TALK.zip](http://89.40.31.51/downloads/PETSGI-TALK.zip)**.
 Extract both PRG and matching x16net.bin into a writable directory.
@@ -15,7 +14,7 @@ RAM. Start PETSGI-TALK.PRG and press Return on the application welcome to Enter 
 - Contents: Up/Down highlight, Return opens, B/Left back, Q quit.
 - The deck uses 40x30 native text for legibility and an 80x60 TOC.
 - Each navigation loads and immediately runs server-generated BASIC.
-  TOC uses a 3,161-byte text-label/route asset; no pictures.
+  TOC uses a 4,251-byte text-label/route asset; no pictures.
 
 Source: [talk.cgi](https://github.com/oodler577/p5-PETSGI/blob/main/cgi-bin/x16/serialcard/talk.cgi),
 [editable slides.json](https://github.com/oodler577/p5-PETSGI/blob/main/server/x16/apps/talk/slides.json),
@@ -25,8 +24,7 @@ preformatted, reader_menu and the existing X16 CGI transport.
 Limit 54 slides and 26 body/heading rows per screen; overflow is an
 explicit error. It is X16 loader-4 only; other targets are future work.
 
-All 29 current HTTP slide responses checked for correct BASIC load address and
-linked lines. Tests cover every slide's navigation and TOC focus.
+All 39 current slide renderings passed size, load-address, layout, navigation and TOC focus tests. Earlier live HTTP and emulator checks are recorded below.
 The presentation screenshot used in the conventional deck was confirmed
 by Brett. The text-only deck contains no screenshot data. See
 [[Agent Assisted Application Development|Agent-Assisted-Application-Development]] and [[Conference Handoff]].
@@ -86,7 +84,7 @@ mode type the matching number and press Enter. This is manual switching,
 not automatic synchronization of playback position. No new client ZIP
 is needed for this update.
 
-## Current 29-slide conference deck (December 16)
+## Previous 29-slide conference deck (December 16)
 
 Immediately after slide 14 (application anatomy):
 - Slide 15, How Big Can a Response Be? Current loader 4 budgets:
@@ -105,3 +103,16 @@ needed. All 29 live PRGs checked; native emulator selected slides 15/16.
 [Payload limits](http://89.40.31.51/downloads/talk/payload.png) |
 [Multi-file packages](http://89.40.31.51/downloads/talk/assets.png) |
 [29-slide contents](http://89.40.31.51/downloads/talk/toc-29.png).
+
+
+## Current 39-slide conference deck (December 18)
+
+The [conventional presentation](https://chatgpt.com/space/page_034a19fd6800819195dd34c7abdc5657) and X16 text companion have corresponding titles and numbering. The conventional deck contains actual browser landing-page screenshots and hardware photos; the X16 version substitutes compact text and direct URLs.
+
+- Slides 1–17: overview; 18–19: X16 serialcard and Santa; 20: PET 4032/PETdisk MAX and integrated modified VICE device; 21: direct CGI browser demo; 22: Q&A.
+- Slides 23–38: optional technical and browser reference; 39: all 16 CGI links.
+- Plan: 20 minutes overview, 10 X16, 10 PET, 5 browser, 5 Q&A/contingency.
+- Use existing PETSGI-TALK.zip; no new loader needed. The updated server-side slide source is deployed.
+- Version 0.1.0-beta.2 of modified VICE provides the writable PET Santa demo via PETSGI-SANTA-WRITE.bat. Physical PETdisk MAX writes are not yet verified.
+
+Deck tests: 397 assertions; full suite: 1,051 assertions passed. Branch pet-santa-writes, commit 202fb31.
