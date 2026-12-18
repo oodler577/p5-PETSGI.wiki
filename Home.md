@@ -31,3 +31,7 @@ Commander X16 with an R49 ROM and the serial-network emulator overlay.
 - [[Application Anatomy]] — app-specific client packages, CGI entries, native launch screens and verification.
 
 - [[Christmas Guestbook]] — native X16 public greeting book using SQLite and reusable POST forms.
+
+## PET 4032 network applications
+
+- [PET Applications](PET-Applications): emulated PETdisk MAX, native LOAD menus, typed input and read-only Santa SQLite views.

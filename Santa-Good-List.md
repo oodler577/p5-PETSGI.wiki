@@ -55,3 +55,7 @@ under /var/www/petsgi/lib and /var/www/petsgi/cgi-bin/x16/serialcard.
 Evidence /root/projects/petsgi-evidence/2026-12-16-santa includes PNGs,
 emulator screen logs, test scripts, test output and SHA256SUMS.
 No presentation changes were made. Physical PET work remains pending.
+
+## PET 4032
+
+A [read-only PET edition](PET-Applications) uses the same SQLite model, native 40-column reverse video, cursor navigation, paging and both toys/check state. Write support is explicitly deferred until the emulator exercises real firmware PUT semantics.
