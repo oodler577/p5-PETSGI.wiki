@@ -94,3 +94,38 @@ The Linux VICE firmware-source port 0.1.0-beta.1 exercised:
 - PETSGI regression: 23 files, 850 tests passed (49 new PET assertions).
 
 See [emulator version, screenshots, launch and firmware details](https://github.com/oodler577/vice-petdisk-max/wiki/PETSGI-Application-Development).
+## Christmas refinements
+
+The PET ledger, letter and workshop have two green-monochrome text trees.
+The ledger still allows 12 children per page. From START on device 11
+choose 3 (Jingle Bells). Or from SANTA on device 9 select W (Workshop)
+then J (Play Jingle Bells). It is also a standalone PRG:
+
+    LOAD"JINGLE",11
+    RUN
+
+The chorus of James Lord Pierpont's public-domain Jingle Bells (1857) is
+generated in Perl as linked BASIC 4.0 lines and played on the PET's
+native 6522 VIA CB2 output (one square-wave voice). In VICE enable sound.
+R replays after completion; B/left returns and Q stops & quits, both
+silencing the sound. Prefer those keys to RUN/STOP; if interrupted in
+BASIC, use POKE 59464,0:POKE 59467,PEEK(59467) AND 227 to silence.
+Physical machines without a built-in speaker need suitable sound output;
+do not connect a speaker directly to a VIA output.
+
+PET BASIC LOAD within a running program keeps variables. A newly loaded
+stateless PET page may be larger than its predecessor; allocating
+variables at the old workspace can overwrite its BASIC text. PET40's
+prepare_chained method reserves line 1, sets VARTAB ($2A/$2B) to the
+actual end of the linked PRG, and executes CLR before its own variables
+are allocated. This is specific to PET BASIC 4.0, not a generic BASIC
+keyword. The cursor renderer, pilot input and player use it. No new
+emulator build is required. Audio was recorded in Linux VICE and its
+note fundamentals matched the intended C4, D4, E4, F4 and G4. Native
+PET audio is deliberately monophonic, not X16 PSG audio.
+
+Tested in Linux VICE: start -> music -> back -> input -> typed greeting ->
+back; Santa -> workshop -> Jingle Bells -> workshop -> list -> page 2.
+Recorded audio contains the expected C4, D4, E4, F4, G4 notes and becomes
+silent when complete. All 910 PETSGI tests passed in 24 files.
+See the [emulator wiki screenshots](https://github.com/oodler577/vice-petdisk-max/wiki/PETSGI-Application-Development).

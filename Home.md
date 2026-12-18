@@ -35,3 +35,5 @@ Commander X16 with an R49 ROM and the serial-network emulator overlay.
 ## PET 4032 network applications
 
 - [PET Applications](PET-Applications): emulated PETdisk MAX, native LOAD menus, typed input and read-only Santa SQLite views.
+
+- [Browser Information Pages](Browser-Information-Pages): experimenters can open the bare CGI URL in a browser for emulator and client setup instructions, without altering the binary transport.
