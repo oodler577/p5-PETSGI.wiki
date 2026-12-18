@@ -101,3 +101,32 @@ still requires compatible hardware/emulator support.
 5. Prepare fallback ZIP and slide deck offline before the talk.
 6. Mark physical PET verification and any discovered hardware limitations
    in the wiki and slides. No claim of IEC verification yet.
+
+## December 18: live firmware-backed VICE PET demonstration
+
+The physical PET 4032 is currently unstable. A VICE fork supports
+the user's PETdisk MAX V2.0 (ESP32) reported firmware revision
+2479b4c96d26d568a28625613cfa2bce30139895 by compiling the original
+Bitfixer disk state machine, directory and NetworkDataSource source code
+with host adapters. This is source-level native firmware reuse, not
+an ESP32 binary or electrical simulation. It preserves the standard
+LOAD "$",10 / LIST and LOAD "HELLO",10 / RUN workflow with no special
+PET client. The Perl CGI is unchanged.
+
+- [VICE PETdisk MAX implementation and usage](https://github.com/oodler577/vice-petdisk-max/blob/petdisk-max/README-PETDISK-MAX.md)
+- [Windows CI builds](https://github.com/oodler577/vice-petdisk-max/actions)
+- [Plain Windows PET baseline](https://github.com/oodler577/vice-petdisk-max/actions/runs/50258691647/artifacts/17210862519)
+- [Original firmware directory screenshot](https://github.com/oodler577/vice-petdisk-max/blob/petdisk-max/docs/evidence/fwdir.png)
+- [Original firmware running HELLO](https://github.com/oodler577/vice-petdisk-max/blob/petdisk-max/docs/evidence/fwhello.png)
+- [Original firmware running the conference program](https://github.com/oodler577/vice-petdisk-max/blob/petdisk-max/docs/evidence/fwpcc.png)
+
+Verified Linux xpet/AUTOMATED fixture: actual firmware generated the
+PETDISK MAX V2.0 / BUILD 2479B4C directory, paginated the network listing,
+retrieved and executed live HELLO and PCCDEMO (1,305 bytes across three
+ranges), and contacted the original Bitfixer reference server. The
+PETDISK.CFG network mapping also works. HTTP only, read-only LOAD for
+devices 8–11 in the firmware-backed host implementation. SD cards,
+SAVE, OPEN, D64 mounting, ESP32 firmware flashing, Wi-Fi and physical
+IEEE signal timing are not emulated. Windows runtime and physical
+hardware remain pending. Retain the earlier independent compatibility
+bridge as a fallback; distinguish it from the firmware-backed mode.
