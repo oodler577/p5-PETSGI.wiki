@@ -1,7 +1,6 @@
 # PETSGI
 
-PETSGI serves executable BASIC pages from a Perl CGI. The active demo uses
-Commander X16 with an R49 ROM and the serial-network emulator overlay.
+PETSGI serves executable BASIC pages from a Perl CGI. The active demos use Commander X16 with the R49 serial-network overlay and Commodore PET 4032 with modified VICE PETdisk MAX firmware support.
 
 - [Quick Start](Quick-Start)
 - [Capabilities and Tested Platforms](Capabilities-and-Tested-Platforms)
@@ -34,6 +33,16 @@ Commander X16 with an R49 ROM and the serial-network emulator overlay.
 
 ## PET 4032 network applications
 
-- [PET Applications](PET-Applications): emulated PETdisk MAX, native LOAD menus, typed input and read-only Santa SQLite views.
+- [PET Applications](PET-Applications): emulated PETdisk MAX, native LOAD menus, typed input and opt-in writable Santa SQLite views.
 
 - [Browser Information Pages](Browser-Information-Pages): experimenters can open the bare CGI URL in a browser for emulator and client setup instructions, without altering the binary transport.
+
+## Live application directory
+
+- [Demo server](http://89.40.31.51/) — full CGI directory and download links.
+- [Application Directory](Application-Directory)
+- [X16 Serialcard](X16-Serialcard)
+- [PETdisk MAX File Service](PETdisk-MAX-File-Service)
+- [X16 Meatloaf](X16-Meatloaf) — experimental.
+- [Shared Hosting](Shared-Hosting)
+- [View Santa’s List](http://89.40.31.51/cgi-bin/web/santa.cgi) and [View Guest Book](http://89.40.31.51/cgi-bin/web/guestbook.cgi) — read-only browser views. Use native apps to edit and sign.

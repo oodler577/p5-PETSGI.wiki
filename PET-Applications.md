@@ -151,3 +151,7 @@ back; Santa -> workshop -> Jingle Bells -> workshop -> list -> page 2.
 Recorded audio contains the expected C4, D4, E4, F4, G4 notes and becomes
 silent when complete. All 910 PETSGI tests passed in 24 files.
 See the [emulator wiki screenshots](https://github.com/oodler577/vice-petdisk-max/wiki/PETSGI-Application-Development).
+
+## All PET mappings
+
+The [server PET setup guide](http://89.40.31.51/pet40/petdisk-max/) provides complete read-only and writable CFG examples including Wi-Fi placeholders. Unit 9 is Santa (choose one endpoint), unit 10 is conference, unit 11 is pilot and unit 8 is the new read-only file service. See [PETdisk MAX File Service](PETdisk-MAX-File-Service). The modified VICE firmware ignores Wi-Fi credential entries; leave real passwords out of shared files.

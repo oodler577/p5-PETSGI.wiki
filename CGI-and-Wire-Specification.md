@@ -26,3 +26,5 @@ saved KERNAL memory limit before BASIC loads the executable.
 A failed or truncated transfer leaves the current page in control. PETSGI URLs
 serve executable code over plain HTTP. Use a server whose programs you intend
 to run.
+
+The [PETdisk MAX file service](PETdisk-MAX-File-Service) mirrors the upstream PHP normal wire protocol including unpaged/paged directories, stat/length, ranges, TIME and opt-in PUT create/append/update. GET cannot select a mutation through op=, and the public unit 8 is read-only. Browser information and the dedicated database views are not a new native transport.

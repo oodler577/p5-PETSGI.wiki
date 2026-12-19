@@ -1,0 +1,5 @@
+# Shared-hosting deployment
+
+PETSGI uses normal Perl CGI and can run under an ordinary hosting account. The source archive contains the CGI scripts, data templates, static application directory and docs. Install PETSGI in your hosting Perl, using a local Perl library if needed. Preserve the source-relative sibling lib, server and cgi-bin layout. Serve web/public at document root (or regenerate with `perl tools/build-web.pl --origin http://your-host.example --output /tmp/petsgi-public`). Supply client ZIP/PRG downloads separately. Configure CGI execution and keep exact binary Content-Length. Keep databases, cache and the PETdisk file root private, and never reseed the live demo databases. Optional DBI and DBD::SQLite are needed by the database applications and views.
+
+See the installed Deployment POD and the source docs/SHARED-HOSTING.md, WEB-PORTAL.md and RELEASE-HANDOFF.md. The planned post-0.002 tool will provide a dry-run install, interpreter/dependency checks, root configuration, safe data preservation, per-host HTML regeneration, and HTTP smoke checks. It is not implemented in 0.002.

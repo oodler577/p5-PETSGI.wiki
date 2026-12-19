@@ -4,7 +4,8 @@
 | --- | --- |
 | Commander X16 with R49 ROM, serial-network overlay 0.2.1, and x16net ABI 1 | Emulator tested for the hello menu, About, both readings, B and Left-arrow Back, the server clock, and launching catalog PRGs |
 | Physical X16 serial card | Hardware verification pending |
-| Commodore PET 40-column and PETdisk MAX | Earlier renderer and binding retained; Perl regression fixtures |
+| Commodore PET 40-column and PETdisk MAX | Firmware-backed modified VICE tested with native LOAD and writable Santa sequential PUT; physical write interoperability pending |
+| Commander X16 and Meatloaf | Experimental conference CGI; Perl protocol fixtures, no end-to-end emulator or hardware test |
 | Commodore 64 and Meatloaf | Earlier binding retained; Perl regression fixtures |
 
 The common code describes pages and serializes BASIC program records. The X16
@@ -22,3 +23,5 @@ The catalog pilot was also verified on the R49 serial-network emulator. It
 launched the prebuilt BASIC greeting and animated Matrix Digital Rain using
 the original 1,560-byte upstream PRG. All 140 Perl tests passed at
 [14f36d0](https://github.com/oodler577/p5-PETSGI/commit/14f36d09f674cb6bc911f78cee070947e5ee01f9).
+
+The post-conference [live directory](http://89.40.31.51/) exposes these current applications. The PETdisk file-service comparison matched 17 upstream PHP wire responses on disposable files; see [PETdisk MAX File Service](PETdisk-MAX-File-Service). The browser views are read-only and share the existing public demo data.
