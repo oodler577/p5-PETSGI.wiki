@@ -28,3 +28,11 @@ serve executable code over plain HTTP. Use a server whose programs you intend
 to run.
 
 The [PETdisk MAX file service](PETdisk-MAX-File-Service) mirrors the upstream PHP normal wire protocol including unpaged/paged directories, stat/length, ranges, TIME and opt-in PUT create/append/update. GET cannot select a mutation through op=, and the public unit 8 is read-only. Browser information and the dedicated database views are not a new native transport.
+
+## Meatloaf (experimental)
+
+The [Meatloaf CGI development guide](Meatloaf-CGI-Development) covers
+the separate IEC file and explicit HTTP interfaces. It includes the
+method/body mappings, native application transport requirements, server
+validation and shared model/database design. The serialcard loader
+protocol above does not govern the Meatloaf client.

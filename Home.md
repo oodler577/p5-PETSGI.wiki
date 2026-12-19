@@ -44,6 +44,7 @@ PETSGI serves executable BASIC pages from a Perl CGI. The active demos use Comma
 - [X16 Serialcard](X16-Serialcard)
 - [PETdisk MAX File Service](PETdisk-MAX-File-Service)
 - [X16 Meatloaf](X16-Meatloaf) — experimental.
+- [Meatloaf CGI development](Meatloaf-CGI-Development) — read and write applications, protocol tests, and Perl developer manual.
 - [Shared Hosting](Shared-Hosting)
 - [View Santa’s List](http://89.40.31.51/cgi-bin/web/santa.cgi) and [View Guest Book](http://89.40.31.51/cgi-bin/web/guestbook.cgi) — read-only browser views. Use native apps to edit and sign.
 
