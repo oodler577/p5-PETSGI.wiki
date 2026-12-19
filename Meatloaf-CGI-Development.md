@@ -7,7 +7,7 @@ reference is official firmware **1.4.985e6f45** (S3 Pro build 20261219.00).
 [HTTP client guide](https://github.com/idolpx/meatloaf/blob/985e6f45/docs/http-full-client-features.md).
 
 The full installable [PETSGI::Manual::Meatloaf POD](https://github.com/oodler577/p5-PETSGI/blob/x16-meatloaf/lib/PETSGI/Manual/Meatloaf.pod)
-is on the integration branch. It includes a complete read-only CGI,
+is in the integration source. It includes a complete read-only CGI,
 sample resource and form handling, a private Guestbook model submission
 example, CGI::Tiny input checks, and hosting guidance. After installing
 that development version, read it with:
@@ -29,9 +29,7 @@ executable bytes.
 **Explicit HTTP application.** Open a read/write IEC channel and set
 HTTP method, headers and body explicitly. A server can decode traditional
 URL-encoded form data or JSON using ordinary Perl CGI APIs. Reuse the
-PETSGI domain model, form descriptions and renderers. Interactive native
-programs require a verified IEC transfer routine to receive and run the
-next page. The serialcard loader's SYS 8192 and device 8 temporary-file
+PETSGI domain model, form descriptions and renderers. Interactive native programs use the R49 IEC transfer helper to receive and run the next page. The serialcard loader's SYS 8192 and device 8 temporary-file
 convention must not be assumed on Meatloaf.
 
 ## Wire mapping
@@ -127,8 +125,8 @@ is configured, use its selected unit (10 here) and its URL in U$:
     30 PRINT#1,"H CONTENT-TYPE: APPLICATION/X-WWW-FORM-URLENCODED"
     40 PRINT#1,"B NAME=HOLLY&TOY1=TRAIN"
     50 PRINT#1,"S"
-    60 PRINT#1,"STATUS"
-    70 S$="":GET#1,A$:S$=S$+A$:IF ST=0 THEN 70
+    60 PRINT#1,"STATUS":S$=""
+    70 GET#1,A$:S$=S$+A$:IF ST=0 THEN 70
     80 PRINT S$
     90 PRINT#1,"R-B"
     100 GET#1,A$:IF A$<>"" THEN PRINT A$;
@@ -152,7 +150,7 @@ error detection, bounded reception and retry in the client.
 3. Return an accurate status, binary type/length or a receipt, with
    Cache-Control: no-store for fresh forms/receipts. The existing
    X16 form contract limits the URL-encoded request to 254 bytes
-   and generated interactive PRGs to 4096 bytes.
+   and generated Meatloaf interactive PRGs to 8192 bytes (serialcard remains 4096).
 4. Test transport failures where the transaction committed but the
    reply was lost. Preserve the original nonce and submission in
    the client and ensure retry returns the original receipt.
@@ -164,33 +162,115 @@ error detection, bounded reception and retry in the client.
 The [POD](https://github.com/oodler577/p5-PETSGI/blob/x16-meatloaf/lib/PETSGI/Manual/Meatloaf.pod)
 includes a Perl/CGI::Tiny worked example accepting a bounded POST and
 calling App::Guestbook::mutate with validated form fields. The JSON
-receipt can be inspected through full HTTP mode. Native page transport
-will be implemented separately.
+receipt can be inspected through full HTTP mode. The native page transport is provided separately by PETSGI::Target::X16::MeatloafForm.
 
-## Santa and Guestbook
+## Santa and Guestbook: reusable native form examples
 
-The planned X16 Meatloaf CGIs will reuse App::Santa, App::Guestbook
-and the common X16 field editor. They will share each app's existing
-SQLite database with serialcard and use the same configuration variables
-PETSGI_SANTA_DB and PETSGI_GUESTBOOK_DB. No production database is
-duplicated or reseeded. Test on private database copies first,
-including Meatloaf-to-serialcard and serialcard-to-Meatloaf visibility,
-a stale Santa edit, the two checks and a Guestbook retry after a lost
-receipt.
+Both [Santa CGI](https://github.com/oodler577/p5-PETSGI/blob/x16-meatloaf/cgi-bin/x16/meatloaf/santa.cgi)
+and [Guestbook CGI](https://github.com/oodler577/p5-PETSGI/blob/x16-meatloaf/cgi-bin/x16/meatloaf/guestbook.cgi)
+reuse App::Santa, App::Guestbook and the existing native X16 field editor.
+They resolve the same exact files as serialcard through
+PETSGI_SANTA_DB and PETSGI_GUESTBOOK_DB. There is no replication or separate
+database for IEC. Configure those paths only once and never seed the live
+databases when installing another access method. The applications are
+public fictional/demo records, not an authentication example.
 
-The current [Santa](Santa-Good-List) and [Guestbook](Christmas-Guestbook)
-serialcard guides remain the working entry points. The Meatloaf
-application endpoints and IEC form client are pending implementation.
+    LOAD"HTTP://89.40.31.51/CGI-BIN/X16/MEATLOAF/SANTA.CGI",10
+    RUN
+
+    LOAD"HTTP://89.40.31.51/CGI-BIN/X16/MEATLOAF/GUESTBOOK.CGI",10
+    RUN
+
+If Meatloaf is device 8, append ?UNIT=8 to the app URL and use device 8
+in LOAD. The renderer validates 8–15 and carries the unit forward.
+For a different server configure PETSGI_MEATLOAF_URL to that CGI's
+canonical lowercase HTTP(S) URL, not an untrusted Host header. The
+default unit can also be configured by PETSGI_MEATLOAF_UNIT.
+
+### Adapting an existing PETSGI X16 form model
+
+Use a separate CGI entry point. For example, with an already initialized
+test Guestbook SQLite database:
+
+    use PETSGI::App::Guestbook;
+    use PETSGI::Adapter::X16FormCGI;
+    use PETSGI::Target::X16::Guestbook;
+
+    my $app = PETSGI::App::Guestbook->new(
+        db => '/private/demo/guestbook.sqlite',
+    );
+    my $url = 'http://example.test/cgi-bin/guestbook.cgi';
+
+    PETSGI::Adapter::X16FormCGI->run(
+        meatloaf => 1, unit => 10,
+        get    => sub { $app->get(@_) },
+        post   => sub { $app->mutate(@_) },
+        render => sub {
+            my ($page, $unit) = @_;
+            PETSGI::Target::X16::Guestbook::render(
+                $page, meatloaf => 1, url => $url, unit => $unit,
+            );
+        },
+    );
+
+The adapter has a bounded GET/HEAD/POST contract. A GET query page=menu
+or page=sign_1 reads a page; POST page=sign accepts the encoded form.
+Santa has page=add_1, page=save and page=check. PUT is supported by the
+generic Meatloaf HTTP resource binding but not by these form endpoints.
+HTTP 200 returns a native tokenized BASIC page, including model-level
+error screens; malformed protocol requests use HTTP 4xx. Rendered pages
+include the original shared nonce, revision and validation rules.
+
+The native X16 renderer uses D$ for the page/action and P$ for the
+URL-encoded submission. To add a renderer, use the same field editor
+and pass its BASIC::Program into
+MeatloafForm::transfer($program,$url,$unit). Reserve lines 900–999,
+RAM bank 1 and $0400–$04ff; the helper uses RESTORE and assumes no
+other DATA statements. Its continuous KERNAL TALK reads at most 8192
+bytes, including the two-byte $0801 load address. The code checks the
+links, line numbers, NUL terminators and exact end before installing
+the next screen. No SD scratch file or SYS 8192 resident serial loader
+is needed. Validate server-side with validate_prg($prg,'basic',5).
+The R49 helper must be rebuilt and verified for any alternate BASIC
+ROM. Structural validation is not a code sandbox.
+
+### PETSCII and HTTP details that matter
+
+- BASIC-generated ASCII lowercase names/nonce bytes ($61–$7a) must be
+  emitted as PETSCII $41–$5a; ASCII uppercase values must be emitted
+  as $c1–$da to preserve the HTTP case. The pinned Meatloaf firmware
+  converts command strings to UTF-8. Raw response and simple SAVE
+  bytes do not undergo this text conversion.
+- B replaces the request body; B+ appends it. A BASIC string cannot
+  exceed 255 characters; chunk long requests and retain the complete
+  encoded payload for retries. The shipped forms accept up to 254
+  bytes and a restricted alphabet; a general form needs percent
+  encoding of literal plus, ampersand, percent, and other delimiters.
+- S starts/delegates the request, and reading STATUS triggers any
+  deferred transfer. Read through EOI; the final byte is valid.
+  Select R-B for the raw response bytes, not JSON Pointer output
+  or decoded text. Read and check ST immediately; close the logical
+  file on success and failure.
+- Verify method, exact content length and body with the private echo
+  probe before using your own application. Use SQLite backups during
+  integration, check the same data from serialcard and Meatloaf,
+  simulate a lost receipt and reject stale revisions. Do not expose
+  the raw test echo or a generic writable file root as a public service.
 
 ## Evidence and integration status (2026-12-19)
 
-- Server-side GET/HEAD/POST/PUT and binding fixtures: **31 test files,
-  1,279 passing tests** on the integration branch.
-- Isolated loopback Apache CGI test: exact form POST and binary POST/PUT,
-  successful HEAD, method/size errors, directory and X16 HELLO.PRG,
-  rejection of conference writes and mutating GET.
-- POD checked; the manual, echo CGI and tests are included in dist build.
-- Real X16/firmware application navigation, write fidelity, timing
-  and HTTP Range interoperability are still unverified.
+- Stock R49 native IEC: local and HTTP LOAD/SAVE, full-mode HTTP POST/PUT,
+  response status and raw binary reads tested at 2 and 8 MHz.
+- Santa and Guestbook: actual guest BASIC navigation and mutation at
+  device 10/8 MHz and device 8/2 MHz using private backups; serialcard
+  cross-transport visibility and idempotent retry covered by Perl tests.
+- Conference live CGI HELLO.PRG loads; 1541/coexisting Meatloaf and both
+  serial network cards verified with distinct programs.
+- ROM-backed 1541 writeback is restricted to 2 MHz because stock R49
+  produced a truncated file at 8 MHz; this is independent of native
+  Meatloaf writes.
+- Native compatibility is based on 1.4.985e6f45; actual ESP32 firmware
+  emulation, representative physical hardware, general HTTP Range,
+  full JSON Pointer and other firmware protocols remain unverified.
 
 [Integration checkpoint](https://github.com/oodler577/p5-PETSGI/blob/x16-meatloaf/docs/MEATLOAF-INTEGRATION.md).
