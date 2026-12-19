@@ -8,8 +8,7 @@ The PET client shares the same public SQLite guestbook as the X16.
 - [X16 version](http://89.40.31.51/cgi-bin/x16/serialcard/guestbook.cgi)
 - [All PET applications](http://89.40.31.51/pet40/petdisk-max/)
 
-Use the firmware-enabled modified [VICE beta 2](https://github.com/oodler577/vice-petdisk-max/releases/tag/petdisk-max-0.1.0-beta.2).
-Extract the PET setup ZIP in the VICE directory and run PETSGI-GUESTBOOK.bat.
+The complete PET Guestbook ZIP includes the firmware-enabled modified [VICE beta 2](https://github.com/oodler577/vice-petdisk-max/releases/tag/petdisk-max-0.1.0-beta.2) Windows x64 runtime, all upstream DLLs, ROMs, assets and licenses. Extract the entire ZIP into a writable directory and run PETSGI-GUESTBOOK.bat. No separate VICE installation is required.
 Its CFG maps Guestbook to unit 8 (in place of the generic read-only file
 service), retains writable Santa on 9, conference on 10 and pilot on 11.
 Writes are explicitly enabled on 8 and 9.
