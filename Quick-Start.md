@@ -17,3 +17,8 @@ and install the project Perl modules in the sibling lib directory. Apache must
 allow CGI and deliver the exact binary Content-Length without compression.
 
 For the X16 choose [X16 Serialcard](X16-Serialcard) and download the appropriate ZIP, or [all demo PRGs and drivers](http://89.40.31.51/downloads/PETSGI-X16-ALL.zip). For PET use the [PETdisk MAX guide](http://89.40.31.51/pet40/petdisk-max/) and its two complete CFG examples. The read-only and write-enabled Santa examples use unit 9. The conference and pilot demos use 10 and 11. The new read-only file service uses 8.
+
+For the new PET guestbook, extract the [setup ZIP](http://89.40.31.51/downloads/PETSGI-PET-GUESTBOOK.zip)
+into VICE beta 2 and start PETSGI-GUESTBOOK.bat. At BASIC READY type
+`LOAD"GUESTBOOK",8` then `RUN`. This config replaces the generic file server
+on 8 and retains writable Santa, conference and pilot on 9–11.

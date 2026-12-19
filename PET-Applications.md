@@ -155,3 +155,10 @@ See the [emulator wiki screenshots](https://github.com/oodler577/vice-petdisk-ma
 ## All PET mappings
 
 The [server PET setup guide](http://89.40.31.51/pet40/petdisk-max/) provides complete read-only and writable CFG examples including Wi-Fi placeholders. Unit 9 is Santa (choose one endpoint), unit 10 is conference, unit 11 is pilot and unit 8 is the new read-only file service. See [PETdisk MAX File Service](PETdisk-MAX-File-Service). The modified VICE firmware ignores Wi-Fi credential entries; leave real passwords out of shared files.
+
+## Christmas Guestbook
+The [PET Guestbook](PET-Guestbook) reads and signs the shared X16 guestbook.
+The [Guestbook setup ZIP](http://89.40.31.51/downloads/PETSGI-PET-GUESTBOOK.zip)
+contains the launcher, full CFG and optional bootstrap PRG. Use the Guestbook
+configuration to assign device 8 to the Guestbook rather than generic files;
+Santa, conference and pilot remain on devices 9–11.

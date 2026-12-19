@@ -40,4 +40,4 @@ confirmation, durable SQLite save, list refresh and Q. Unit tests cover
 pagination, max lengths, invalid characters, idempotent retry and cap.
 All 795 tests passed; Windows acceptance and physical hardware are pending.
 
-[View Guest Book](http://89.40.31.51/cgi-bin/web/guestbook.cgi) in a browser. [Sign Guest Book](http://89.40.31.51/cgi-bin/x16/serialcard/guestbook.cgi) opens native connection instructions with ZIP, PRG and CGI URL. The browser page is read-only; the X16 client submits the greeting.
+[View Guest Book](http://89.40.31.51/cgi-bin/web/guestbook.cgi) in a browser. [Sign Guest Book on X16](http://89.40.31.51/cgi-bin/x16/serialcard/guestbook.cgi) or [Sign Guest Book on PET](http://89.40.31.51/cgi-bin/pet40/petdisk-max/guestbook.cgi) opens native connection instructions with downloads, PRG and CGI URL. The browser page remains read-only. Both native clients submit to the same SQLite database. See [PET Guestbook](PET-Guestbook).

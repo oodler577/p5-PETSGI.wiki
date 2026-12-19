@@ -25,3 +25,7 @@ the original 1,560-byte upstream PRG. All 140 Perl tests passed at
 [14f36d0](https://github.com/oodler577/p5-PETSGI/commit/14f36d09f674cb6bc911f78cee070947e5ee01f9).
 
 The post-conference [live directory](http://89.40.31.51/) exposes these current applications. The PETdisk file-service comparison matched 17 upstream PHP wire responses on disposable files; see [PETdisk MAX File Service](PETdisk-MAX-File-Service). The browser views are read-only and share the existing public demo data.
+
+The PET 4032 native Guestbook now passes an actual firmware-backed Linux VICE
+signing test, including the firmware PUT, shared SQLite commit and server-confirmed
+receipt screen. Physical sequential writes remain pending. See [PET Guestbook](PET-Guestbook).

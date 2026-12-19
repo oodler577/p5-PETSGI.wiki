@@ -12,3 +12,7 @@ Use [modified VICE beta 2](https://github.com/oodler577/vice-petdisk-max/release
 The Perl service supplies flat PRG, SEQ and D64 files, case-insensitive length queries, paged/unpaged directory reads, ranged reads, TIME, and optional PUT create/append/update. It passed 17 exact body/status tests against the original PHP, with TIME-format and resulting-file checks. It intentionally restricts paths and methods more than upstream. Keep files outside document root; use PETSGI_PETDISK_ROOT. Only set PETSGI_PETDISK_WRITE=1 on a controlled private instance; the wire protocol has no authentication. Do not expose the CGI or database directory as a virtual disk. Physical hardware testing is separate.
 
 The corrected complete CFG was tested with the firmware-backed Linux VICE PET 4032. `LOAD"HELLO",8` and `RUN` fetched the 57-byte PRG from the public CGI. The actual emulated screen displayed HELLO FROM THE PETSGI FILE DISK and READY. The HTTP access log confirmed the firmware's length and byte-range requests.
+
+The separate [Guestbook setup](PET-Guestbook) temporarily assigns unit 8
+to the writable Guestbook CGI instead. The generic file-service endpoint and
+original CFG files continue to work.

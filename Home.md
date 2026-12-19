@@ -46,3 +46,7 @@ PETSGI serves executable BASIC pages from a Perl CGI. The active demos use Comma
 - [X16 Meatloaf](X16-Meatloaf) — experimental.
 - [Shared Hosting](Shared-Hosting)
 - [View Santa’s List](http://89.40.31.51/cgi-bin/web/santa.cgi) and [View Guest Book](http://89.40.31.51/cgi-bin/web/guestbook.cgi) — read-only browser views. Use native apps to edit and sign.
+
+The [PET Christmas Guestbook](PET-Guestbook) shares the X16 guestbook.
+[Sign on PET](http://89.40.31.51/cgi-bin/pet40/petdisk-max/guestbook.cgi) or
+[sign on X16](http://89.40.31.51/cgi-bin/x16/serialcard/guestbook.cgi).
