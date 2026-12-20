@@ -1,5 +1,174 @@
 # Shared-hosting deployment
 
-PETSGI uses normal Perl CGI and can run under an ordinary hosting account. The source archive contains the CGI scripts, data templates, static application directory and docs. Install PETSGI in your hosting Perl, using a local Perl library if needed. Preserve the source-relative sibling lib, server and cgi-bin layout. Serve web/public at document root (or regenerate with `perl tools/build-web.pl --origin http://your-host.example --output /tmp/petsgi-public`). Supply client ZIP/PRG downloads separately. Configure CGI execution and keep exact binary Content-Length. Keep databases, cache and the PETdisk file root private, and never reseed the live demo databases. Optional DBI and DBD::SQLite are needed by the database applications and views.
+## Start here — no shell or CPAN needed
 
-See the installed Deployment POD and the source docs/SHARED-HOSTING.md, WEB-PORTAL.md and RELEASE-HANDOFF.md. The planned post-0.002 tool will provide a dry-run install, interpreter/dependency checks, root configuration, safe data preservation, per-host HTML regeneration, and HTTP smoke checks. It is not implemented in 0.002.
+Use a shared hosting account that supports **Perl CGI**, not just PHP or static
+HTML. The first exercise is a single read-only CGI with all its non-core Perl
+dependencies embedded. It requires a standard Perl 5.16 or later; it has been
+tested on the reference VM's Perl 5.38.2. Your host's actual Perl and CGI
+behavior still need testing.
+
+1. Download [PETSGI-HELLO-CGI.zip](http://petsgi.org/downloads/PETSGI-HELLO-CGI.zip)
+   and extract it on your computer. The file to upload is **hello.cgi**.
+2. Sign into your hosting control panel (e.g. cPanel). Open File Manager.
+   Find the CGI-enabled directory for your site, commonly `public_html/cgi-bin`.
+   If it is missing, ask the host which directory supports executable Perl CGI.
+3. Upload hello.cgi. Keep the name lowercase and the Unix LF line endings.
+   Use File Manager's Permissions dialog to set **755**: owner read/write/execute,
+   group and others read/execute only. Never use 777.
+4. The script uses `#!/usr/bin/env perl`. If your host specifies a different
+   Perl interpreter, change only the first line to its documented absolute path
+   (for example `#!/usr/bin/perl`). Do not change the embedded dependency block.
+5. Open `http://YOUR-DOMAIN/cgi-bin/hello.cgi?setup=1` in your browser
+   (substitute your actual URL, including any subdirectory). You should see
+   "Your PETSGI application is running". Click **Run connection check**.
+   It checks native GET and HEAD responses, binary type, lengths, compression,
+   and X16 BASIC line links. You can also download the generated HELLO.PRG.
+6. On X16 For All Time enable native Meatloaf (device 10), and at READY type
+   the LOAD and RUN displayed by your setup page. For example:
+
+       LOAD"HTTP://YOUR-DOMAIN/CGI-BIN/HELLO.CGI",10
+       RUN
+
+   The greeting is HELLO FROM YOUR OWN WEB HOST! and POWERED BY PERL PETSGI.
+   The serialcard loader can also use the CGI URL in its URL editor over HTTP.
+
+[Try the reference setup page](http://petsgi.org/cgi-bin/starter/hello.cgi?setup=1)
+before uploading. The setup page requires no database, private credentials,
+JavaScript libraries, other uploads, or CPAN installation. The browser checker
+is useful but does not replace actual LOAD/RUN testing.
+
+### Edit your first application
+
+Open the CGI in a plain text editor, search for `sub greeting` near the end,
+and change the printable single-line text passed to `text`. Keep lines short
+for the target screen. Upload again, check, and LOAD/RUN. The long generated
+dependency section is not for editing. New dependencies, other target profiles,
+and database applications may require a different packaging method.
+
+### HTTP and HTTPS
+
+HTTP carries data and executable BASIC without encryption or authenticated
+server identity; use only public, non-sensitive demos and trusted networks and
+endpoints. HTTPS encrypts the connection and authenticates the server when
+certificate validation is enabled. A browser's padlock alone does not prove
+that the legacy device can use HTTPS. The serialcard loader currently needs
+plain HTTP; PETdisk MAX examples use HTTP; native Meatloaf TLS behavior
+depends on device/firmware or emulator support and certificate validation.
+Do not force HTTP-to-HTTPS redirection for legacy endpoints without testing
+the actual client. The reference site at petsgi.org is HTTP-only at present.
+No real credentials, personal data or sensitive submissions should be sent
+over HTTP. Host TLS setup and testing is a separate administrative step.
+
+### Troubleshooting
+
+- Raw Perl source displayed or downloaded instead of a setup page: remove
+  the uploaded script immediately and ask the provider to enable CGI.
+- 403: confirm CGI is allowed and its executable permission is 755.
+- 500: check the provider's CGI error log (cPanel Errors), shebang, Perl
+  version, LF line endings and permissions; missing core modules may indicate
+  a nonstandard Perl build.
+- 404: check the site's CGI directory and exact lowercase upload name.
+- Browser page works but connection check fails: redirects, access challenges,
+  compression, missing Content-Length or an HTML error page can break LOAD.
+  Ask the provider to preserve binary CGI output and exact lengths.
+- Check passed but LOAD fails: verify device number, actual URL, DNS, network,
+  client scheme support, and emulator trace. Use the direct URLs, not ML
+  shortcodes unless you registered those yourself.
+
+## Advanced author or account with shell access
+
+The source is `examples/hello.cgi`. To create the same standalone CGI from
+the checkout, install the pinned build dependency and runtime modules in the
+build environment (not on the final hosting account):
+
+    cpanm --installdeps .
+    cpanm CGI::Tiny@1.003 Dispatch::Fu@1.07 Util::H2O@0.24 Util::H2O::More@0.4.6 App::FatPacker@0.010008
+    perl tools/pack-hello.pl --output /path/to/hello.cgi
+
+The builder selects the documented versions, includes all needed pure-Perl
+modules and preserves their licenses (see STARTER-LICENSES.md). Only this
+starter's dependency closure is supported; XS/SQLite cannot be made portable
+merely by fatpacking. A general application packer is future work.
+Optional CLI server check (core HTTP::Tiny; HTTPS requires suitable TLS modules):
+
+    perl tools/check-hosting.pl http://YOUR-DOMAIN/cgi-bin/hello.cgi
+
+On a module-capable shared account, install into a user-owned directory:
+
+    cpanm --local-lib="$HOME/perl5" PETSGI
+
+For a source checkout, install its dependencies and use the checkout's lib
+directory. Use the absolute include path supplied by your host, not assumptions
+about HOME under CGI.
+
+## Read-only network file services
+
+Keep data outside the public document root, in a dedicated account-owned
+directory, not the entire home directory. Example PETdisk MAX CGI:
+
+```perl
+#!/usr/bin/env perl
+use strict;
+use warnings;
+use lib '/home/ACCOUNT/perl5/lib/perl5';
+use PETSGI;
+use PETSGI::App::Files;
+use PETSGI::Binding::PETdiskMax;
+
+PETSGI->run(
+    binding => PETSGI::Binding::PETdiskMax->new,
+    app => PETSGI::App::Files->new(
+        root => '/home/ACCOUNT/petsgi-files',
+        profile => 'petdisk-max',
+        read_only => 1,
+    ),
+);
+```
+
+Example Meatloaf CGI (verify the actual path mapping and firmware):
+
+```perl
+#!/usr/bin/env perl
+use strict;
+use warnings;
+use lib '/home/ACCOUNT/perl5/lib/perl5';
+use PETSGI;
+use PETSGI::App::Files;
+use PETSGI::Binding::Meatloaf;
+
+PETSGI->run(
+    binding => PETSGI::Binding::Meatloaf->new(
+        header => 'MY C64 ARCHIVE',
+        base_path => '/cgi-bin/meatloaf.cgi',
+    ),
+    app => PETSGI::App::Files->new(
+        root => '/home/ACCOUNT/petsgi-files',
+        profile => 'meatloaf',
+        read_only => 1,
+    ),
+);
+```
+
+If using a separate rewrite-based layout, see examples/meatloaf.htaccess.example;
+do not expose private files or enable writes simply to make the directory work.
+
+## Full application deployment (advanced)
+
+See [WEB-PORTAL.md](https://github.com/oodler577/p5-PETSGI/blob/main/docs/WEB-PORTAL.md), [PETdisk MAX file service](PETdisk-MAX-File-Service)
+and the Deployment POD. The full reference portal is not a one-click deployment.
+Configure its downloads, application support files, and CGI environment
+separately. For native Meatloaf Santa/Guestbook, set PETSGI_MEATLOAF_URL to
+the exact public CGI URL for each script and PETSGI_SANTA_DB or
+PETSGI_GUESTBOOK_DB to the absolute, existing private SQLite file. Initialization
+requires optional DBI/DBD::SQLite; write-enabled demos need private writable
+data directories and are not authenticated applications.
+Use `perl tools/build-web.pl --origin http://YOUR-DOMAIN` to generate portal
+commands for your own origin. Registered reference shortcodes are suppressed
+unless explicitly enabled; on a private CGI installation leave
+PETSGI_DEMO_SHORTCODES unset. Keep original PET and serialcard applications
+as separate deployments.
+
+VPS/LAMP administrators can use Apache ScriptAlias and the reference
+configuration in the Deployment POD. TLS provisioning, generic application
+packaging and an HTML-to-native renderer are separate follow-up phases.

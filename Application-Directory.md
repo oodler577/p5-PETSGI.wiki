@@ -1,9 +1,11 @@
 # Live application directory
 
-Open [PETSGI demo server](http://89.40.31.51/). The portal lists 39 native examples and experimental test applications, grouped by [X16 Serialcard](X16-Serialcard), [PETdisk MAX File Service](PETdisk-MAX-File-Service) (including the PET applications), and [X16 Meatloaf](X16-Meatloaf) (experimental). The [IEC test bench](Meatloaf-IEC-Lab) adds [VIC-20](http://89.40.31.51/vic20/meatloaf/), [C64](http://89.40.31.51/c64/meatloaf/), [C64 Ultimate](http://89.40.31.51/c64u/meatloaf/) and [C128](http://89.40.31.51/c128/meatloaf/) profiles. Each guide includes the native CGI URL and available client downloads or BASIC LOAD commands. The X16 Meatloaf guide contains the four registered ML: shortcodes; the other profiles are server/PRG tested only.
+Open [PETSGI demo server](http://petsgi.org/). The portal lists 39 native examples and experimental test applications, grouped by [X16 Serialcard](X16-Serialcard), [PETdisk MAX File Service](PETdisk-MAX-File-Service) (including the PET applications), and [X16 Meatloaf](X16-Meatloaf) (experimental). The [IEC test bench](Meatloaf-IEC-Lab) adds [VIC-20](http://petsgi.org/vic20/meatloaf/), [C64](http://petsgi.org/c64/meatloaf/), [C64 Ultimate](http://petsgi.org/c64u/meatloaf/) and [C128](http://petsgi.org/c128/meatloaf/) profiles. Each guide includes the native CGI URL and available client downloads or BASIC LOAD commands. The X16 Meatloaf guide contains the four registered ML: shortcodes; the other profiles are server/PRG tested only.
 
-- [View Santa’s List](http://89.40.31.51/cgi-bin/web/santa.cgi)
-- [View Guest Book](http://89.40.31.51/cgi-bin/web/guestbook.cgi)
-- [Sign Guest Book on X16](http://89.40.31.51/cgi-bin/x16/serialcard/guestbook.cgi) or [Sign Guest Book on PET](http://89.40.31.51/cgi-bin/pet40/petdisk-max/guestbook.cgi)
+- [View Santa’s List](http://petsgi.org/cgi-bin/web/santa.cgi)
+- [View Guest Book](http://petsgi.org/cgi-bin/web/guestbook.cgi)
+- [Sign Guest Book on X16](http://petsgi.org/cgi-bin/x16/serialcard/guestbook.cgi) or [Sign Guest Book on PET](http://petsgi.org/cgi-bin/pet40/petdisk-max/guestbook.cgi)
 
 The HTML database views are read-only. They display public demo data and link to the native instructions; writes are performed using the native client. Source catalog, generator, template and static pages ship in the CPAN candidate. [Shared Hosting](Shared-Hosting) explains how to deploy your own portal.
+
+[Host your own CGI](http://petsgi.org/shared-hosting/) — read-only X16 starter ZIP, browser connection checker, deployment instructions and HTTP/HTTPS notes.

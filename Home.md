@@ -39,16 +39,16 @@ PETSGI serves executable BASIC pages from a Perl CGI. The active demos use Comma
 
 ## Live application directory
 
-- [Demo server](http://89.40.31.51/) — full CGI directory and download links.
+- [Demo server](http://petsgi.org/) — full CGI directory and download links.
 - [Application Directory](Application-Directory)
 - [X16 Serialcard](X16-Serialcard)
 - [PETdisk MAX File Service](PETdisk-MAX-File-Service)
 - [X16 Meatloaf](X16-Meatloaf) — native IEC emulator tested; physical firmware experimental.
 - [Meatloaf IEC test bench](Meatloaf-IEC-Lab) — initial VIC-20, C64, C64 Ultimate and C128 profiles, native X16 probes and shortcode fixes.
 - [Meatloaf CGI development](Meatloaf-CGI-Development) — read and write applications, protocol tests, and Perl developer manual.
-- [Shared Hosting](Shared-Hosting)
-- [View Santa’s List](http://89.40.31.51/cgi-bin/web/santa.cgi) and [View Guest Book](http://89.40.31.51/cgi-bin/web/guestbook.cgi) — read-only browser views. Use native apps to edit and sign.
+- [Shared Hosting](Shared-Hosting) — upload a standalone CGI without shell or CPAN; [live setup guide](http://petsgi.org/shared-hosting/).
+- [View Santa’s List](http://petsgi.org/cgi-bin/web/santa.cgi) and [View Guest Book](http://petsgi.org/cgi-bin/web/guestbook.cgi) — read-only browser views. Use native apps to edit and sign.
 
 The [PET Christmas Guestbook](PET-Guestbook) shares the X16 guestbook.
-[Sign on PET](http://89.40.31.51/cgi-bin/pet40/petdisk-max/guestbook.cgi) or
-[sign on X16](http://89.40.31.51/cgi-bin/x16/serialcard/guestbook.cgi).
+[Sign on PET](http://petsgi.org/cgi-bin/pet40/petdisk-max/guestbook.cgi) or
+[sign on X16](http://petsgi.org/cgi-bin/x16/serialcard/guestbook.cgi).
