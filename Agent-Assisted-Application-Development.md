@@ -76,3 +76,10 @@ a new matching ZIP when the local welcome changes. Do not assume this
 X16 client UI is available on PET or IEC devices.
 
 New CGI entry points in the distribution use the MIT notice from the existing scripts. Preserve third-party notices and the framework license.
+
+
+For PETSGI 0.003 and later, use `$p->lines(<<'ENDBASIC')` to append
+numbered BASIC blocks (see [Page DSL and Response Sources](Page-DSL-and-Response-Sources)).
+Use explicit `sprintf` arguments for validated dynamic data. Prefer the
+higher-level Page DSL where it expresses the intended application, and
+verify byte equivalence when converting an existing native renderer.
