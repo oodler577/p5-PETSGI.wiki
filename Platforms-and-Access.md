@@ -9,7 +9,10 @@ An access method describes how that client reaches the service.
 | Commander X16 | X16 | serialcard, using x16net |
 | Commander X16 | X16 | calypsocard, a future implementation |
 | Commander X16 | X16 | [Meatloaf](X16-Meatloaf), experimental |
-| Commodore 64 | C64 | Meatloaf protocol fixtures only; no live example |
+| Commodore VIC-20 | Unexpanded VIC-20 | Meatloaf test endpoints |
+| Commodore 64 | Native C64 BASIC | Meatloaf test endpoints |
+| Commodore 64 Ultimate | C64 BASIC mode | Meatloaf test endpoints |
+| Commodore 128 | Native 40-column BASIC 7 | Meatloaf test endpoints |
 | Commodore PET | 4032 / PET40 | PETdisk MAX |
 
 Shared page and widget data lives under lib/PETSGI. Target-specific
@@ -29,5 +32,10 @@ without an HTTP redirect.
 | Commander X16 / serialcard | [Server guide](http://89.40.31.51/x16/serialcard/) · [Wiki](X16-Serialcard) |
 | PET 4032 / PETdisk MAX | [Server guide](http://89.40.31.51/pet40/petdisk-max/) · [Wiki](PETdisk-MAX-File-Service) |
 | Commander X16 / Meatloaf (experimental) | [Server guide](http://89.40.31.51/x16/meatloaf/) · [Wiki](X16-Meatloaf) |
+| VIC-20 / Meatloaf | [Server guide](http://89.40.31.51/vic20/meatloaf/) |
+| C64 / Meatloaf | [Server guide](http://89.40.31.51/c64/meatloaf/) |
+| C64 Ultimate / Meatloaf | [Server guide](http://89.40.31.51/c64u/meatloaf/) |
+| C128 / Meatloaf | [Server guide](http://89.40.31.51/c128/meatloaf/) |
 
-The directory lists implemented examples only. Additional IEC platforms and access methods will be added after their native client tests.
+The additional IEC platforms are implemented server/PRG tests, not claims
+of hardware or firmware interoperability. See [Meatloaf IEC Lab](Meatloaf-IEC-Lab).

@@ -5,8 +5,8 @@
 | Commander X16 with R49 ROM, serial-network overlay 0.2.1, and x16net ABI 1 | Emulator tested for the hello menu, About, both readings, B and Left-arrow Back, the server clock, and launching catalog PRGs |
 | Physical X16 serial card | Hardware verification pending |
 | Commodore PET 40-column and PETdisk MAX | Firmware-backed modified VICE tested with native LOAD and writable Santa sequential PUT; physical write interoperability pending |
-| Commander X16 and Meatloaf | Experimental conference CGI; Perl protocol fixtures, no end-to-end emulator or hardware test |
-| Commodore 64 and Meatloaf | Earlier binding retained; Perl regression fixtures |
+| Commander X16 and Meatloaf | Native R49 LOAD/RUN and sequential GET/POST verified at 2 and 8 MHz; private SQLite form tests previously passed; physical firmware unverified |
+| VIC-20, C64, C64 Ultimate and C128 / Meatloaf | Initial hello/conference/status/diagnostics live CGI, binary PRG and HTTP checks; native device tests pending |
 
 The common code describes pages and serializes BASIC program records. The X16
 target owns the $0801 address, display text, keyboard menu code, and resident

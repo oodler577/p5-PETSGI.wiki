@@ -6,7 +6,7 @@ reference is official firmware **1.4.985e6f45** (S3 Pro build 20261219.00).
 [Versioned firmware source](https://github.com/idolpx/meatloaf/tree/985e6f4545fc98289f36b081fef7cc0890d374c8) ·
 [HTTP client guide](https://github.com/idolpx/meatloaf/blob/985e6f45/docs/http-full-client-features.md).
 
-The full installable [PETSGI::Manual::Meatloaf POD](https://github.com/oodler577/p5-PETSGI/blob/x16-meatloaf/lib/PETSGI/Manual/Meatloaf.pod)
+The full installable [PETSGI::Manual::Meatloaf POD](https://github.com/oodler577/p5-PETSGI/blob/main/lib/PETSGI/Manual/Meatloaf.pod)
 is in the integration source. It includes a complete read-only CGI,
 sample resource and form handling, a private Guestbook model submission
 example, CGI::Tiny input checks, and hosting guidance. After installing
@@ -103,7 +103,7 @@ response stdout.
 
 ## Test explicit HTTP writes first
 
-The branch contains [echo.cgi](https://github.com/oodler577/p5-PETSGI/blob/x16-meatloaf/cgi-bin/x16/meatloaf/echo.cgi),
+The branch contains [echo.cgi](https://github.com/oodler577/p5-PETSGI/blob/main/cgi-bin/x16/meatloaf/echo.cgi),
 a bounded nonpersistent probe for a private test CGI host.
 It returns JSON describing the method, path, raw query,
 selected headers, byte length, hex and SHA-256 of a body up to 512 bytes.
@@ -159,15 +159,15 @@ error detection, bounded reception and retry in the client.
    records and nicknames only. Real apps require access control,
    TLS and appropriate abuse prevention.
 
-The [POD](https://github.com/oodler577/p5-PETSGI/blob/x16-meatloaf/lib/PETSGI/Manual/Meatloaf.pod)
+The [POD](https://github.com/oodler577/p5-PETSGI/blob/main/lib/PETSGI/Manual/Meatloaf.pod)
 includes a Perl/CGI::Tiny worked example accepting a bounded POST and
 calling App::Guestbook::mutate with validated form fields. The JSON
 receipt can be inspected through full HTTP mode. The native page transport is provided separately by PETSGI::Target::X16::MeatloafForm.
 
 ## Santa and Guestbook: reusable native form examples
 
-Both [Santa CGI](https://github.com/oodler577/p5-PETSGI/blob/x16-meatloaf/cgi-bin/x16/meatloaf/santa.cgi)
-and [Guestbook CGI](https://github.com/oodler577/p5-PETSGI/blob/x16-meatloaf/cgi-bin/x16/meatloaf/guestbook.cgi)
+Both [Santa CGI](https://github.com/oodler577/p5-PETSGI/blob/main/cgi-bin/x16/meatloaf/santa.cgi)
+and [Guestbook CGI](https://github.com/oodler577/p5-PETSGI/blob/main/cgi-bin/x16/meatloaf/guestbook.cgi)
 reuse App::Santa, App::Guestbook and the existing native X16 field editor.
 They resolve the same exact files as serialcard through
 PETSGI_SANTA_DB and PETSGI_GUESTBOOK_DB. There is no replication or separate
@@ -273,4 +273,11 @@ ROM. Structural validation is not a code sandbox.
   emulation, representative physical hardware, general HTTP Range,
   full JSON Pointer and other firmware protocols remain unverified.
 
-[Integration checkpoint](https://github.com/oodler577/p5-PETSGI/blob/x16-meatloaf/docs/MEATLOAF-INTEGRATION.md).
+[Integration checkpoint](https://github.com/oodler577/p5-PETSGI/blob/main/docs/MEATLOAF-INTEGRATION.md).
+
+## Executable root and new target profiles
+
+See [Meatloaf IEC Lab](Meatloaf-IEC-Lab) for the opt-in executable root,
+explicit directory prefix, bounded marker actions and evidence. The new
+profiles share the BASIC token subset and Application resource model. No
+new DSL keywords have been introduced.

@@ -15,14 +15,26 @@ for alternate unit IDs, local roots, initial URLs and read-only mode.
 
 ## Applications
 
-    LOAD"HTTP://89.40.31.51/CGI-BIN/X16/MEATLOAF/CONFERENCE.CGI/HELLO.PRG",10
+    LOAD"ML:X16HELLO",10
     RUN
 
-    LOAD"HTTP://89.40.31.51/CGI-BIN/X16/MEATLOAF/SANTA.CGI",10
+    LOAD"ML:X16PETSGI",10
     RUN
 
-    LOAD"HTTP://89.40.31.51/CGI-BIN/X16/MEATLOAF/GUESTBOOK.CGI",10
+    LOAD"ML:X16SANTA",10
     RUN
+
+    LOAD"ML:X16GUESTBOOK",10
+    RUN
+
+X16PETSGI loads the executable conference menu. Its previous root
+was a directory listing, causing SYNTAX ERROR IN 0 when RUN. For the
+old read-only directory mount, use the explicit URL
+`http://89.40.31.51/cgi-bin/x16/meatloaf/conference.cgi/DISK/`.
+Named program URLs are retained. The launcher "Conference disk" preset
+must use that explicit path for LIST rather than RUN. Use the
+[IEC test bench](Meatloaf-IEC-Lab) and [connection guide](http://89.40.31.51/x16/meatloaf/)
+for status, bounded sequential read/write probe and direct URL examples.
 
 Santa's Good List and the Christmas Guestbook use the same SQLite
 databases as their serialcard and PET counterparts. On an alternate

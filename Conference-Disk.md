@@ -130,3 +130,9 @@ SAVE, OPEN, D64 mounting, ESP32 firmware flashing, Wi-Fi and physical
 IEEE signal timing are not emulated. Windows runtime and physical
 hardware remain pending. Retain the earlier independent compatibility
 bridge as a fallback; distinguish it from the firmware-backed mode.
+
+## X16 Meatloaf
+
+Use `LOAD"ML:X16PETSGI",10` then `RUN`. The old mounted read-only
+directory is at `conference.cgi/DISK/`; see [X16 Meatloaf](X16-Meatloaf)
+for tested commands. PET and X16 serialcard retain their previous directory behavior.
