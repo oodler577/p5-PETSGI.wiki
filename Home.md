@@ -52,3 +52,6 @@ PETSGI serves executable BASIC pages from a Perl CGI. The active demos use Comma
 The [PET Christmas Guestbook](PET-Guestbook) shares the X16 guestbook.
 [Sign on PET](http://petsgi.org/cgi-bin/pet40/petdisk-max/guestbook.cgi) or
 [sign on X16](http://petsgi.org/cgi-bin/x16/serialcard/guestbook.cgi).
+
+
+[Download single-file CGI examples and deployment instructions](Single-File-Examples) — curated standalones for 0.003; includes the two file-service work-alikes.

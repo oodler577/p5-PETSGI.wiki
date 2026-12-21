@@ -9,3 +9,6 @@ Open [PETSGI demo server](http://petsgi.org/). The portal lists 39 native exampl
 The HTML database views are read-only. They display public demo data and link to the native instructions; writes are performed using the native client. Source catalog, generator, template and static pages ship in the CPAN candidate. [Shared Hosting](Shared-Hosting) explains how to deploy your own portal.
 
 [Host your own CGI](http://petsgi.org/shared-hosting/) — read-only X16 starter ZIP, browser connection checker, deployment instructions and HTTP/HTTPS notes.
+
+
+[Download single-file CGI examples and deployment instructions](Single-File-Examples) — curated standalones for 0.003; includes the two file-service work-alikes.

@@ -42,3 +42,6 @@ Examples on the reference deployment:
 The helper and latest PET refinements are in the 0.002 source candidate. Browse published releases at https://metacpan.org/dist/PETSGI.
 
 The [live directory](http://89.40.31.51/) links the native CGIs and separate read-only HTML views. The native database application information pages link back to their browser views. Guestbook sign and Santa edit links point at the native application setup, not a browser write form.
+
+
+[Download single-file CGI examples and deployment instructions](Single-File-Examples) — curated standalones for 0.003; includes the two file-service work-alikes.

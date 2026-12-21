@@ -2,6 +2,8 @@
 
 ## Start here — no shell or CPAN needed
 
+For the full list of 28 downloadable applications, see [Single-file examples](Single-File-Examples), including the Meatloaf and PETdisk MAX PHP protocol counterparts. Each supported CGI browser page links to its public, unconfigured download. Use `?download=cgi` to redirect there; `?download=1` continues to mean a native BASIC download on applicable endpoints.
+
 Use a shared hosting account that supports **Perl CGI**, not just PHP or static
 HTML. The first exercise is a single read-only CGI with all its non-core Perl
 dependencies embedded. It requires a standard Perl 5.16 or later; it has been
@@ -89,7 +91,7 @@ build environment (not on the final hosting account):
 The builder selects the documented versions, includes all needed pure-Perl
 modules and preserves their licenses (see STARTER-LICENSES.md). Only this
 starter's dependency closure is supported; XS/SQLite cannot be made portable
-merely by fatpacking. A general application packer is future work.
+merely by fatpacking. The curated builder `tools/pack-examples.pl --output ./standalone` ships in 0.003; see [Single-file examples](Single-File-Examples). A general-purpose tool to generate arbitrary single-file PETSGI applications is planned but has not yet been released.
 Optional CLI server check (core HTTP::Tiny; HTTPS requires suitable TLS modules):
 
     perl tools/check-hosting.pl http://YOUR-DOMAIN/cgi-bin/hello.cgi

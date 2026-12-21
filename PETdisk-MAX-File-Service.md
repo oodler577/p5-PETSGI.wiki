@@ -16,3 +16,6 @@ The corrected complete CFG was tested with the firmware-backed Linux VICE PET 40
 The separate [Guestbook setup](PET-Guestbook) temporarily assigns unit 8
 to the writable Guestbook CGI instead. The generic file-service endpoint and
 original CFG files continue to work.
+
+
+[Download single-file CGI examples and deployment instructions](Single-File-Examples) — curated standalones for 0.003; includes the two file-service work-alikes.

@@ -281,3 +281,6 @@ See [Meatloaf IEC Lab](Meatloaf-IEC-Lab) for the opt-in executable root,
 explicit directory prefix, bounded marker actions and evidence. The new
 profiles share the BASIC token subset and Application resource model. No
 new DSL keywords have been introduced.
+
+
+[Download single-file CGI examples and deployment instructions](Single-File-Examples) — curated standalones for 0.003; includes the two file-service work-alikes.
