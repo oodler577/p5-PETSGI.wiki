@@ -284,3 +284,5 @@ new DSL keywords have been introduced.
 
 
 [Download single-file CGI examples and deployment instructions](Single-File-Examples) — curated standalones for 0.003; includes the two file-service work-alikes.
+
+[Meatloaf device overview](Meatloaf) — device context, protocol mapping, evidence and maintainer links.

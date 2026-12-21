@@ -174,3 +174,5 @@ as separate deployments.
 VPS/LAMP administrators can use Apache ScriptAlias and the reference
 configuration in the Deployment POD. TLS provisioning, generic application
 packaging and an HTML-to-native renderer are separate follow-up phases.
+
+[Network devices](Network-Devices) — device context, protocol mapping, evidence and maintainer links.

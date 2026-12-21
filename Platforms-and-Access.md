@@ -39,3 +39,5 @@ without an HTTP redirect.
 
 The additional IEC platforms are implemented server/PRG tests, not claims
 of hardware or firmware interoperability. See [Meatloaf IEC Lab](Meatloaf-IEC-Lab).
+
+[Network devices](Network-Devices) — shareable website overviews and deeper technical notes for PETdisk MAX, Meatloaf and the X16 serial/network card.

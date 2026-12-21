@@ -50,3 +50,5 @@ request encoding, bounded binary PRG validation and the shared form
 model. The complete installable manual is
 PETSGI::Manual::Meatloaf. Use test database copies for writes during
 development and only trusted application URLs.
+
+[Meatloaf device overview](Meatloaf) — device context, protocol mapping, evidence and maintainer links.

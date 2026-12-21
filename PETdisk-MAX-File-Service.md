@@ -19,3 +19,5 @@ original CFG files continue to work.
 
 
 [Download single-file CGI examples and deployment instructions](Single-File-Examples) — curated standalones for 0.003; includes the two file-service work-alikes.
+
+[PETdisk MAX device overview](PETdisk-MAX) — device context, protocol mapping, evidence and maintainer links.

@@ -113,3 +113,5 @@ length and browser-information checks on the live server. Each of the
 five non-persistent probes accepted correct marker POST/PUT and rejected
 invalid/oversized payloads. Existing Santa and Guestbook were read only;
 PET and serialcard connection pages remained reachable. See the source repository’s `docs/IEC-LAB.md` for the maintainer checkpoint.
+
+[Meatloaf device overview](Meatloaf) — device context, protocol mapping, evidence and maintainer links.
