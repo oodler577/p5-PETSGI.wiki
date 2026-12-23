@@ -21,7 +21,7 @@ Source snapshot:
   current development source. No claim about exact latest web-flasher binary.
 
 Current PETSGI serialcard loader and x16net.bin use plain HTTP/TCP only;
-the DC VM has no HTTPS listener configured. Future work should keep URI
+as of December 23, 2026, the DC VM serves HTTPS for petsgi.org using a public Let’s Encrypt certificate, while retaining port 80 with no redirect. Client TLS support must be tested separately. Future work should keep URI
 scheme selection within the access-method driver, not the application DSL,
 and use a publicly trusted certificate covering the server hostname/IP.
 Test valid HTTPS, rejection of mismatched/expired certificates, and binary

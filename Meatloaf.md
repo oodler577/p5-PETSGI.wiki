@@ -108,3 +108,5 @@ exact firmware revision, platform and memory configuration, actual IEC
 unit, requested URI, HTTP trace (method/status/length and relevant
 headers, no credentials), and native BASIC output. Report observations
 on the [PETSGI issue tracker](https://github.com/oodler577/p5-PETSGI/issues).
+
+- [Perl128 0.03 for C128](Perl128-Distribution) — independent native Perl suite, verified releases, 40/80-column menu and complete 1571/1581 development kits.

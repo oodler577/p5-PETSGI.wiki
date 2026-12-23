@@ -115,3 +115,5 @@ invalid/oversized payloads. Existing Santa and Guestbook were read only;
 PET and serialcard connection pages remained reachable. See the source repository’s `docs/IEC-LAB.md` for the maintainer checkpoint.
 
 [Meatloaf device overview](Meatloaf) — device context, protocol mapping, evidence and maintainer links.
+
+- [Perl128 0.03 for C128](Perl128-Distribution) — independent native Perl suite, verified releases, 40/80-column menu and complete 1571/1581 development kits.

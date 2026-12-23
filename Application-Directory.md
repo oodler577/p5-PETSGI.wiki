@@ -14,3 +14,5 @@ The HTML database views are read-only. They display public demo data and link to
 [Download single-file CGI examples and deployment instructions](Single-File-Examples) — curated standalones for 0.003; includes the two file-service work-alikes.
 
 [Network devices](Network-Devices) — shareable website overviews and deeper technical notes for PETdisk MAX, Meatloaf and the X16 serial/network card.
+
+- [Perl128 0.03 for C128](Perl128-Distribution) — independent native Perl suite, verified releases, 40/80-column menu and complete 1571/1581 development kits.
