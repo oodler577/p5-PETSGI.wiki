@@ -117,3 +117,5 @@ on the [PETSGI issue tracker](https://github.com/oodler577/p5-PETSGI/issues).
 See [Native IEC Forms](Native-IEC-Forms), [the application directory](https://petsgi.org/applications/), and [current capabilities](Capabilities-and-Tested-Platforms). The reference server now responds to inclusive single byte ranges. Stock VICE tests use local fixtures; physical S3 interoperability remains pending. No Meatloaf firmware changes.
 
 For the native C128 BASIC 7 and read-only 1764 experiments, see [C128 BASIC 7 and 1764](C128-BASIC-7-and-1764). No REU is necessary to use PETSGI applications and no Meatloaf firmware changes are required.
+
+For PETSGI 0.006, see the [optional native C128 1764 cross-LOAD cache](C128-REU-Cache). Ordinary clients remain REU-independent.

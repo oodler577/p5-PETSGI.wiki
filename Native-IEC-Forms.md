@@ -162,3 +162,5 @@ uses BASIC 7 BANK 0 to access RAM under the ROM, and restores BANK 15.
 ## 0.005: native C128 BASIC 7
 
 See [C128 BASIC 7 and 1764](C128-BASIC-7-and-1764) for the bounded local snapshot, memory benchmark, separate 40/80 views and optional read-only FETCH test. C64/GO64 and the wire protocol remain unchanged.
+
+For PETSGI 0.006, see the [optional native C128 1764 cross-LOAD cache](C128-REU-Cache). Ordinary clients remain REU-independent.

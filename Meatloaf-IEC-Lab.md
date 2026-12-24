@@ -124,3 +124,5 @@ PET and serialcard connection pages remained reachable. See the source repositor
 See [Native IEC Forms](Native-IEC-Forms), [the application directory](https://petsgi.org/applications/), and [current capabilities](Capabilities-and-Tested-Platforms). The reference server now responds to inclusive single byte ranges. Stock VICE tests use local fixtures; physical S3 interoperability remains pending. No Meatloaf firmware changes.
 
 Native C128 diagnostics now include BENCH.PRG and REU.PRG only on the C128 profile: [C128 BASIC 7 and 1764](C128-BASIC-7-and-1764). No firmware changes.
+
+For PETSGI 0.006, see the [optional native C128 1764 cross-LOAD cache](C128-REU-Cache). Ordinary clients remain REU-independent.

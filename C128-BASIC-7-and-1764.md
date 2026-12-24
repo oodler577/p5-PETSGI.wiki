@@ -196,3 +196,5 @@ checking browser pages over both HTTP and HTTPS. The stock VICE editor
 fixtures also captured the exact native Santa edit and check payloads
 and reached a local receipt in both display modes. No public database
 mutations, physical S3 runs, or physical REU writes were performed.
+
+For PETSGI 0.006, see the [optional native C128 1764 cross-LOAD cache](C128-REU-Cache). Ordinary clients remain REU-independent.

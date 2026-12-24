@@ -68,3 +68,4 @@ The [PET Christmas Guestbook](PET-Guestbook) shares the X16 guestbook.
 - [Live guestbook](https://petsgi.org/cgi-bin/web/guestbook.cgi) — new messages display the submitting client profile and network interface; older entries remain Unknown.
 
 - [Native C128 BASIC 7 and 1764](C128-BASIC-7-and-1764) — 40/80-column cached forms, local search, benchmarks and optional read-only DMA.
+- [Optional 1764 cross-LOAD cache (0.006)](C128-REU-Cache) — native Santa and Guestbook, explicit opt-in, diagnostics and physical tests.
