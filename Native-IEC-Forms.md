@@ -158,3 +158,7 @@ uses BASIC 7 BANK 0 to access RAM under the ROM, and restores BANK 15.
   NULL/Unknown attribution, and the database integrity check passed.
   No test wrote a public guestbook or Santa entry.
 - Source: [06f121d](https://github.com/oodler577/p5-PETSGI/commit/06f121d10c021ce15145fee3c20430662edce9d6).
+
+## 0.005: native C128 BASIC 7
+
+See [C128 BASIC 7 and 1764](C128-BASIC-7-and-1764) for the bounded local snapshot, memory benchmark, separate 40/80 views and optional read-only FETCH test. C64/GO64 and the wire protocol remain unchanged.

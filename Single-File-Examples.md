@@ -137,3 +137,5 @@ as static attachments outside the executable CGI directory. Never enable
 a download of an installed CGI with private settings. Published downloads
 are tested on Perl 5.38.2; declared compatibility is Perl 5.16+, not a
 guarantee on all old or minimal hosting Perl installations.
+
+0.005 curated examples include the native C128 BENCH.PRG and read-only REU.PRG via the standalone C128 diagnostics CGI; the SQLite apps remain ordinary multipackage CGI deployments.

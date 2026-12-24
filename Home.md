@@ -66,3 +66,5 @@ The [PET Christmas Guestbook](PET-Guestbook) shares the X16 guestbook.
 - [Develop with PETSGI](https://petsgi.org/develop/) — source, documentation and hosting guides.
 - [Native IEC Forms](Native-IEC-Forms) — C64/GO64 and native C128 Santa and Guestbook, actual device commands and S3 acceptance checklist.
 - [Live guestbook](https://petsgi.org/cgi-bin/web/guestbook.cgi) — new messages display the submitting client profile and network interface; older entries remain Unknown.
+
+- [Native C128 BASIC 7 and 1764](C128-BASIC-7-and-1764) — 40/80-column cached forms, local search, benchmarks and optional read-only DMA.

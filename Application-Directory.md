@@ -21,3 +21,5 @@ The HTML database views are read-only. They display public demo data and link to
 ## App-first navigation
 
 Browse [applications](https://petsgi.org/applications/) or the [developer guide](https://petsgi.org/develop/). Santa and Guestbook now include C64 and C128 connection pages and actual emulator previews. Follow [Native IEC Forms](Native-IEC-Forms) for the verified commands and proposed (pending) shortcodes.
+
+[Native C128 BASIC 7 and 1764](C128-BASIC-7-and-1764) — improved Santa and Guestbook, BENCH.PRG and optional REU.PRG. [Machine guide](https://petsgi.org/c128/meatloaf/).

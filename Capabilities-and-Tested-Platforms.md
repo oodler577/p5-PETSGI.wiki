@@ -30,3 +30,7 @@ The post-conference [live directory](http://89.40.31.51/) exposes these current 
 The PET 4032 native Guestbook now passes an actual firmware-backed Linux VICE
 signing test, including the firmware PUT, shared SQLite commit and server-confirmed
 receipt screen. Physical sequential writes remain pending. See [PET Guestbook](PET-Guestbook).
+
+## Native C128 0.005
+
+Stock VICE 3.7.1 verified 40/80-column local previews, two-page navigation, name/nickname search, sequential guestbook form bytes, receipt and transfer checks. The 256 KiB isolated REU fixture read distinct markers in four banks; absent REU reported no repeatable DMA. Neither result is physical acceptance or proof of write capability. [C128 BASIC 7 and 1764](C128-BASIC-7-and-1764).
