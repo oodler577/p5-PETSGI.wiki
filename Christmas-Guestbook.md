@@ -41,3 +41,10 @@ pagination, max lengths, invalid characters, idempotent retry and cap.
 All 795 tests passed; Windows acceptance and physical hardware are pending.
 
 [View Guest Book](http://89.40.31.51/cgi-bin/web/guestbook.cgi) in a browser. [Sign Guest Book on X16](http://89.40.31.51/cgi-bin/x16/serialcard/guestbook.cgi) or [Sign Guest Book on PET](http://89.40.31.51/cgi-bin/pet40/petdisk-max/guestbook.cgi) opens native connection instructions with downloads, PRG and CGI URL. The browser page remains read-only. Both native clients submit to the same SQLite database. See [PET Guestbook](PET-Guestbook).
+
+
+## Automatic client profile (PETSGI 0.004)
+
+See [Native IEC Forms](Native-IEC-Forms), [the application directory](https://petsgi.org/applications/), and [current capabilities](Capabilities-and-Tested-Platforms). The reference server now responds to inclusive single byte ranges. Stock VICE tests use local fixtures; physical S3 interoperability remains pending. No Meatloaf firmware changes.
+
+Each new entry is stamped with the server-selected platform/interface (X16 serialcard or Meatloaf; PETdisk MAX; C64/GO64 or native C128 Meatloaf). Historical entries remain Unknown and nonce retries retain the original origin. Browser views are read-only.

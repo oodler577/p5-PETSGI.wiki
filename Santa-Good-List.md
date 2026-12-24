@@ -61,3 +61,8 @@ No presentation changes were made. Physical PET work remains pending.
 A [read-only PET edition](PET-Applications) uses the same SQLite model, native 40-column reverse video, cursor navigation, paging and both toys/check state. A separate [writable PET edition](PET-Applications#writable-santa-beta-separate-from-the-read-only-edition) is deployed, using the same SQLite database. It requires the write-enabled VICE beta. The read-only edition remains unchanged.
 
 [View Santa’s List](http://89.40.31.51/cgi-bin/web/santa.cgi) in a normal browser. This is a paginated, read-only view of the same fictional ledger. Use the [X16 connection guide](http://89.40.31.51/cgi-bin/x16/serialcard/santa.cgi) or [write-enabled PET guide](http://89.40.31.51/cgi-bin/pet40/petdisk-max/santa-write.cgi) to add or edit records. Neither browser endpoint nor demo database is intended for sensitive personal information.
+
+
+## C64 and C128 (PETSGI 0.004)
+
+See [Native IEC Forms](Native-IEC-Forms), [the application directory](https://petsgi.org/applications/), and [current capabilities](Capabilities-and-Tested-Platforms). The reference server now responds to inclusive single byte ranges. Stock VICE tests use local fixtures; physical S3 interoperability remains pending. No Meatloaf firmware changes.

@@ -6,7 +6,8 @@
 | Physical X16 serial card | Hardware verification pending |
 | Commodore PET 40-column and PETdisk MAX | Firmware-backed modified VICE tested with native LOAD and writable Santa sequential PUT; physical write interoperability pending |
 | Commander X16 and Meatloaf | Native R49 LOAD/RUN and sequential GET/POST verified at 2 and 8 MHz; private SQLite form tests previously passed; physical firmware unverified |
-| VIC-20, C64, C64 Ultimate and C128 / Meatloaf | Initial hello/conference/status/diagnostics live CGI, binary PRG and HTTP checks; native device tests pending |
+| VIC-20 and C64 Ultimate / Meatloaf | Initial hello/conference/status/diagnostics live CGI, binary PRG and HTTP checks; physical tests pending |
+| C64/GO64 and native C128 / Meatloaf | Native 40/80 rendering, sequential form bytes and receipt chainload verified in stock VICE local-disk test; public HTTP range replay verified. Physical S3 read/write acceptance pending. |
 
 The common code describes pages and serializes BASIC program records. The X16
 target owns the $0801 address, display text, keyboard menu code, and resident

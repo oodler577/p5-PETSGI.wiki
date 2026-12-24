@@ -59,3 +59,10 @@ The [PET Christmas Guestbook](PET-Guestbook) shares the X16 guestbook.
 [Network devices](Network-Devices) — shareable website overviews and deeper technical notes for PETdisk MAX, Meatloaf and the X16 serial/network card.
 
 - [Perl128 0.03 for C128](Perl128-Distribution) — independent native Perl suite, verified releases, 40/80-column menu and complete 1571/1581 development kits.
+
+## PETSGI 0.004 release candidate
+
+- [App-first directory](https://petsgi.org/applications/) — filter by app or computer.
+- [Develop with PETSGI](https://petsgi.org/develop/) — source, documentation and hosting guides.
+- [Native IEC Forms](Native-IEC-Forms) — C64/GO64 and native C128 Santa and Guestbook, actual device commands and S3 acceptance checklist.
+- [Live guestbook](https://petsgi.org/cgi-bin/web/guestbook.cgi) — new messages display the submitting client profile and network interface; older entries remain Unknown.

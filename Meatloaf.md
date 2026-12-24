@@ -110,3 +110,8 @@ headers, no credentials), and native BASIC output. Report observations
 on the [PETSGI issue tracker](https://github.com/oodler577/p5-PETSGI/issues).
 
 - [Perl128 0.03 for C128](Perl128-Distribution) — independent native Perl suite, verified releases, 40/80-column menu and complete 1571/1581 development kits.
+
+
+## Range compatibility (PETSGI 0.004)
+
+See [Native IEC Forms](Native-IEC-Forms), [the application directory](https://petsgi.org/applications/), and [current capabilities](Capabilities-and-Tested-Platforms). The reference server now responds to inclusive single byte ranges. Stock VICE tests use local fixtures; physical S3 interoperability remains pending. No Meatloaf firmware changes.

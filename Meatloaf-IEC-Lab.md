@@ -117,3 +117,8 @@ PET and serialcard connection pages remained reachable. See the source repositor
 [Meatloaf device overview](Meatloaf) — device context, protocol mapping, evidence and maintainer links.
 
 - [Perl128 0.03 for C128](Perl128-Distribution) — independent native Perl suite, verified releases, 40/80-column menu and complete 1571/1581 development kits.
+
+
+## Native C64 and C128 forms (PETSGI 0.004)
+
+See [Native IEC Forms](Native-IEC-Forms), [the application directory](https://petsgi.org/applications/), and [current capabilities](Capabilities-and-Tested-Platforms). The reference server now responds to inclusive single byte ranges. Stock VICE tests use local fixtures; physical S3 interoperability remains pending. No Meatloaf firmware changes.
